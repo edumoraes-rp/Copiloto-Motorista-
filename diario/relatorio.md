@@ -10,7 +10,7 @@ Período: **01/11/2026 a 30/11/2026**, 20 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 6.082,56 |
 | **Lucro real** | **R$ 4.612,17** |
 | Margem (lucro ÷ receita) | 43,13% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 7.297,41 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 7.148,00 |
 
 | Indicador | Valor |
 |---|---:|
@@ -59,7 +59,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 3.205,39 |
+| Combustível | R$ 3.354,80 |
 | Taxa de app | R$ 105,98 |
 | Alimentação | R$ 85,95 |
 
@@ -88,9 +88,10 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | 41.713 → 42.200 | etanol | 487 | 38,48 | 12,66 | R$ 3,72 | R$ 143,14 | R$ 0,29 |
 | 42.200 → 42.653 | etanol | 453 | 39,88 | 11,36 | R$ 3,70 | R$ 147,57 | R$ 0,33 |
 | 42.653 → 42.994 | etanol | 341 | 36,88 | 9,25 | R$ 3,67 | R$ 135,36 | R$ 0,40 |
+| 42.994 → 43.414 | etanol | 420 | 39,95 | 10,51 | R$ 3,67 | R$ 146,61 | R$ 0,35 |
 
-- Km depois do último tanque cheio usam 9,25 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 2.863,59 × pago na bomba R$ 3.205,39: sobrou R$ 341,80 de combustível no tanque para os próximos dias.
+- Km depois do último tanque cheio usam 10,51 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 2.863,59 × pago na bomba R$ 3.354,80: sobrou R$ 491,21 de combustível no tanque para os próximos dias.
 - Taxas de app: geradas pela receita R$ 133,02, debitadas R$ 105,98 (R$ 27,04 ainda vão ser debitados)
 - Km fora do expediente: 1414 km (custo R$ 492,41), não entram no lucro do trabalho.
 
@@ -127,7 +128,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | qua 25/11/2026 | 487 | 13h00 | 14 | R$ 717,41 | R$ 296,46 | R$ 420,95 | R$ 1,47 | R$ 32,38 | R$ 427,76 |
 | qui 26/11/2026 | 535 | 10h00 | 14 | R$ 629,69 | R$ 331,33 | R$ 298,36 | R$ 1,18 | R$ 29,84 | R$ 483,32 |
 | sex 27/11/2026 | 259 | 10h00 | 32 | R$ 438,47 | R$ 260,32 | R$ 178,15 | R$ 1,69 | R$ 17,82 | R$ 303,12 |
-| seg 30/11/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
+| seg 30/11/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -149,41 |
 
 ## Alertas
 

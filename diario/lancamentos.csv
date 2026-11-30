@@ -197,4 +197,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 28 e 29/11: sem fechamentos informados; considerados sem trabalho (a confirmar). 177 km (42.994 → 43.171) fora do expediente.
 # 30/11 (seg): saída no km 43.171. Dia aberto.
 30/11/2026;INICIO;43171
+# Sertãozinho: etanol 39,95 L a R$ 4,12 com desconto de R$ 15,18 (NFC-e 196316, 13:08, PIX). Tanque cheio (confirmado).
+30/11/2026;ABASTECIMENTO;149,41;39,95;43414;CHEIO;ETANOL
 30/11/2026;PARCIAL
