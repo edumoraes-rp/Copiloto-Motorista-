@@ -194,3 +194,7 @@ data;tipo;campo1;campo2;campo3;campo4
 27/11/2026;HORAS;10:00
 # Km final de 27/11 = km do abastecimento das 17:16 (42.994), a pedido.
 27/11/2026;FIM;42994
+# 28 e 29/11: sem fechamentos informados; considerados sem trabalho (a confirmar). 177 km (42.994 → 43.171) fora do expediente.
+# 30/11 (seg): saída no km 43.171. Dia aberto.
+30/11/2026;INICIO;43171
+30/11/2026;PARCIAL

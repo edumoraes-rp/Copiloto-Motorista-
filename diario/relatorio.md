@@ -1,29 +1,29 @@
 # Gestor de frota: HB20S 1.0 TGDI 2025/2026 flex (Movida)
 
-Período: **01/11/2026 a 27/11/2026**, 19 dia(s) trabalhado(s)
+Período: **01/11/2026 a 30/11/2026**, 20 dia(s) trabalhado(s)
 
 ## Resultado do período
 
 | | Valor |
 |---|---:|
 | Receita bruta | R$ 10.694,73 |
-| Custo real (combustível + operacionais + manutenção + fixos) | R$ 5.932,56 |
-| **Lucro real** | **R$ 4.762,17** |
-| Margem (lucro ÷ receita) | 44,53% |
+| Custo real (combustível + operacionais + manutenção + fixos) | R$ 6.082,56 |
+| **Lucro real** | **R$ 4.612,17** |
+| Margem (lucro ÷ receita) | 43,13% |
 | Lucro de caixa (receita − tudo que foi pago) | R$ 7.297,41 |
 
 | Indicador | Valor |
 |---|---:|
-| Km rodados | 8223 km (média 432,79 km/dia) |
+| Km rodados | 8223 km (média 411,15 km/dia) |
 | Horas trabalhadas | 185h13 (média 10h54/dia) |
 | Corridas | 409 (ticket médio R$ 26,15) |
 | Ganho por km | R$ 1,30 |
-| Custo por km | R$ 0,72 |
-| Lucro por km | R$ 0,58 |
+| Custo por km | R$ 0,74 |
+| Lucro por km | R$ 0,56 |
 | Ganho por hora | R$ 54,79 |
 | Lucro por hora | R$ 25,85 |
-| Receita média por dia | R$ 562,88 |
-| Lucro real médio por dia | R$ 250,64 |
+| Receita média por dia | R$ 534,74 |
+| Lucro real médio por dia | R$ 230,61 |
 | Melhor dia | dom 22/11/2026: R$ 846,29 |
 | Pior dia | ter 17/11/2026: R$ -221,16 |
 
@@ -35,7 +35,7 @@ Não entram nas médias, no ganho por km/hora nem na meta.
 |---|---|---:|
 | 10/11/2026 | Venda de peptídeo | R$ 1.000,00 |
 
-- Lucro real das corridas R$ 4.762,17 + extras R$ 1.000,00 = **resultado total R$ 5.762,17**
+- Lucro real das corridas R$ 4.612,17 + extras R$ 1.000,00 = **resultado total R$ 5.612,17**
 
 ## Receita por app
 
@@ -53,7 +53,7 @@ Não entram nas médias, no ganho por km/hora nem na meta.
 | Combustível consumido (R$ 0,35/km) | R$ 2.863,59 | R$ 0,35 |
 | Despesas do dia a dia | R$ 85,95 | R$ 0,01 |
 | Taxas de app (99 8,83% da receita) | R$ 133,02 | R$ 0,02 |
-| Custos fixos rateados (R$ 150,00/dia) | R$ 2.850,00 | R$ 0,35 |
+| Custos fixos rateados (R$ 150,00/dia) | R$ 3.000,00 | R$ 0,36 |
 
 Pagamentos lançados (o que saiu do bolso):
 
@@ -92,17 +92,17 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 - Km depois do último tanque cheio usam 9,25 km/L (último consumo medido com etanol) até a próxima medição
 - Combustível consumido R$ 2.863,59 × pago na bomba R$ 3.205,39: sobrou R$ 341,80 de combustível no tanque para os próximos dias.
 - Taxas de app: geradas pela receita R$ 133,02, debitadas R$ 105,98 (R$ 27,04 ainda vão ser debitados)
-- Km fora do expediente: 1237 km (custo R$ 430,77), não entram no lucro do trabalho.
+- Km fora do expediente: 1414 km (custo R$ 492,41), não entram no lucro do trabalho.
 
 ## Planejamento
 
 - Custos fixos: R$ 3.300,00/mês = R$ 150,00 por dia trabalhado (22 dias/mês)
-- **Ponto de equilíbrio:** faturar pelo menos **R$ 312,24 por dia** (rodando ~432,79 km) para não ter prejuízo
-- **Valor mínimo por km:** R$ 0,72. Abaixo disso, na média, o dia dá prejuízo
-- **Meta de receita R$ 700,00/dia:** média atual R$ 562,88 (80,41% da meta); 5 de 19 dia(s) bateram a meta
-- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 387,76/dia, **R$ 8.530,72/mês**
-- **Meta do mês com as receitas extras:** feito R$ 11.694,73 de R$ 15.400,00 (corridas R$ 10.694,73 + extras R$ 1.000,00); faltam R$ 3.705,27 em 3 dias = **R$ 1.235,09 por dia**
-- Projeção do mês no ritmo atual: receita R$ 12.383,37, lucro real **R$ 5.514,09**
+- **Ponto de equilíbrio:** faturar pelo menos **R$ 304,13 por dia** (rodando ~411,15 km) para não ter prejuízo
+- **Valor mínimo por km:** R$ 0,74. Abaixo disso, na média, o dia dá prejuízo
+- **Meta de receita R$ 700,00/dia:** média atual R$ 534,74 (76,39% da meta); 5 de 20 dia(s) bateram a meta
+- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 395,87/dia, **R$ 8.709,19/mês**
+- **Meta do mês com as receitas extras:** feito R$ 11.694,73 de R$ 15.400,00 (corridas R$ 10.694,73 + extras R$ 1.000,00); faltam R$ 3.705,27 em 2 dias = **R$ 1.852,64 por dia**
+- Projeção do mês no ritmo atual: receita R$ 11.764,20, lucro real **R$ 5.073,39**
 
 ## Dia a dia
 
@@ -127,6 +127,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | qua 25/11/2026 | 487 | 13h00 | 14 | R$ 717,41 | R$ 296,46 | R$ 420,95 | R$ 1,47 | R$ 32,38 | R$ 427,76 |
 | qui 26/11/2026 | 535 | 10h00 | 14 | R$ 629,69 | R$ 331,33 | R$ 298,36 | R$ 1,18 | R$ 29,84 | R$ 483,32 |
 | sex 27/11/2026 | 259 | 10h00 | 32 | R$ 438,47 | R$ 260,32 | R$ 178,15 | R$ 1,69 | R$ 17,82 | R$ 303,12 |
+| seg 30/11/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
 
 ## Alertas
 
@@ -137,6 +138,9 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 - 18/11/2026: Falta a hora de início ou de fim: sem ganho por hora.
 - 19/11/2026: Km rodado muito alto (772 km): confira o hodômetro.
 - 22/11/2026: Km rodado muito alto (1288 km): confira o hodômetro.
-- 1237 km rodados fora do expediente (entre um dia e outro): custo de R$ 430,77 que não é do trabalho.
-- Receita média de R$ 562,88/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 137,12).
+- 30/11/2026: Falta o km final do dia.
+- 30/11/2026: Falta a hora de início ou de fim: sem ganho por hora.
+- 30/11/2026: Nenhuma receita lançada.
+- 1414 km rodados fora do expediente (entre um dia e outro): custo de R$ 492,41 que não é do trabalho.
+- Receita média de R$ 534,74/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 165,26).
 
