@@ -10,7 +10,7 @@ Período: **01/12/2026 a 01/12/2026**, 1 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 150,00 |
 | **Lucro real** | **R$ -150,00** |
 | Margem (lucro ÷ receita) | — |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 0,00 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ -143,00 |
 
 | Indicador | Valor |
 |---|---:|
@@ -41,10 +41,22 @@ Período: **01/12/2026 a 01/12/2026**, 1 dia(s) trabalhado(s)
 | Taxas de app (99 8,83% da receita) | R$ 0,00 | — |
 | Custos fixos rateados (R$ 150,00/dia) | R$ 150,00 | — |
 
+Pagamentos lançados (o que saiu do bolso):
+
+| Categoria | Pago |
+|---|---:|
+| Combustível | R$ 143,00 |
+
 ## Combustível
 
-- Consumo real ainda não medido; usando o cadastrado: 9,5 km/L a R$ 3,52/L (R$ 0,37/km)
-- Combustível consumido R$ 0,00 × pago na bomba R$ 0,00: o tanque gastou R$ 0,00 a mais do que foi reposto.
+Consumo medido entre tanques cheios (cada trecho paga o combustível que estava no tanque):
+
+| Trecho (km) | Combustível | Km | Litros | Km/L | R$/L | Custo | R$/km |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 43.414 → 43.808 | etanol | 394 | 36,76 | 10,72 | R$ 3,74 | R$ 137,48 | R$ 0,35 |
+
+- Km depois do último tanque cheio usam 10,72 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 0,00 × pago na bomba R$ 143,00: sobrou R$ 143,00 de combustível no tanque para os próximos dias.
 - Taxas de app: geradas pela receita R$ 0,00, debitadas R$ 0,00 (R$ 0,00 ainda vão ser debitados)
 
 ## Planejamento
@@ -60,13 +72,12 @@ Período: **01/12/2026 a 01/12/2026**, 1 dia(s) trabalhado(s)
 
 | Dia | Km | Horas | Corridas | Receita | Custo real | Lucro real | R$/km | Lucro/hora | Caixa |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| ter 01/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
+| ter 01/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -143,00 |
 
 ## Alertas
 
 - 01/12/2026: Falta o km final do dia.
 - 01/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
 - 01/12/2026: Nenhuma receita lançada.
-- Consumo real ainda não medido: anote litros, km do hodômetro e 'CHEIO' em pelo menos dois abastecimentos de tanque cheio.
 - Receita média de R$ 0,00/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 700,00).
 
