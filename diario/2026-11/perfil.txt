@@ -1,0 +1,23 @@
+# Perfil do carro do Eduardo (atualizado em 02/11/2026). Média informada: ~400 km por dia.
+nome = HB20S 1.0 TGDI 2025/2026 flex (Movida)
+posse = ALUGADO
+
+# Combustível no tanque: ETANOL (tanque cheio em 03/11, R$ 3,52/L).
+# Etanol R$ 3,52 ÷ gasolina R$ 5,74 = 61%: abaixo de 70%, o etanol compensa.
+# Consumo do etanol: 9,5 km/L era a estimativa; o motor usa o medido (9,66 km/L em 04/11) quando houver.
+# vale só até o próximo tanque cheio, quando o consumo real do etanol for medido.
+preco_combustivel = 3,52
+consumo_km_l = 9,5
+
+# Movida: aluguel mensal, pago todo dia 12 (no dia 12 lançar DESPESA;ALUGUEL;3300,00).
+fixo.mensal = Aluguel Movida ; 3300,00
+
+# A locação da Movida inclui todos os gastos do carro (manutenção, pneus, seguro, IPVA): sem reserva por km.
+manutencao_por_km = 0
+
+# 5 dias por semana ≈ 22 dias por mês (5 × 52 ÷ 12 = 21,7)
+dias_trabalhados_mes = 22
+meta_receita_dia = 700,00
+
+# 99, plano Taxa 0%: cobra R$ 52,99 a cada R$ 600 de corridas (= 8,83% da receita da 99).
+taxa_app = 99 ; 52,99 ; 600

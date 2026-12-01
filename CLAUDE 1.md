@@ -90,3 +90,4 @@ Sugestão: o motor de cálculo e a lógica do diário podem ser desenvolvidos e 
 - Contas explicadas em `docs/gestor-de-frota.md` (lucro de caixa × lucro real, consumo real por tanque cheio, ponto de equilíbrio, valor mínimo por km).
 - Painel visual (dashboard): https://claude.ai/artifact/3QRUbw2Lrit1NExaz997WE. `gradle :gestor:run` gera `diario/painel/{dias,apps,perfil}.json`; para atualizar o painel, subir esses JSON como arquivos do painel e trocar a `url` de cada fonte. A página fica em `diario/painel/index.html`.
 - Pedido do Eduardo: ao concluir cada atualização do diário/painel, sempre terminar a resposta com o atalho do painel: https://claude.ai/artifact/3QRUbw2Lrit1NExaz997WE
+- Meses fechados ficam em `diario/AAAA-MM/` (lançamentos, perfil, relatório e JSON do painel). `diario/lancamentos.csv` é sempre o mês corrente; começa com `TANQUE_CHEIO` do último tanque cheio do mês anterior.
