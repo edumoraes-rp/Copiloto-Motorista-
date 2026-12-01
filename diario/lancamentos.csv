@@ -2,8 +2,13 @@ data;tipo;campo1;campo2;campo3;campo4
 # Diário do Eduardo: dezembro/2026. Novembro está em diario/2026-11/. Formato em diario/LEIA-ME.md
 # Tanque cheio de etanol desde 30/11 (km 43.414, R$ 3,74/L, abastecimento de novembro): ponto de partida do consumo.
 01/12/2026;TANQUE_CHEIO;43414;3,74;ETANOL
-# 01/12 (ter): saída no km 43.595 (mesmo km do fim de 30/11). Dia aberto.
+# 01/12 (ter): saída no km 43.595 (mesmo km do fim de 30/11); 12h30 trabalhadas; fim no km 43.960.
 01/12/2026;INICIO;43595
 # Etanol 36,759 L a R$ 4,17 com desconto de R$ 10,29 (Posto Bela Vista, NFC-e 232272, 12:33, PIX). Tanque cheio (confirmado).
 01/12/2026;ABASTECIMENTO;143,00;36,759;43808;CHEIO;ETANOL
-01/12/2026;PARCIAL
+01/12/2026;RECEITA;99;248,19;14
+01/12/2026;RECEITA;Particular;15,00;1
+01/12/2026;RECEITA;Uber;118,44;8
+01/12/2026;RECEITA;Atentiva;117,70;1
+01/12/2026;HORAS;12:30
+01/12/2026;FIM;43960
