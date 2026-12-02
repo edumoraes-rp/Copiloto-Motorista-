@@ -1,3 +1,3 @@
 [
-  {"data": "2026-12-01", "dia": "ter 01/12", "parcial": false, "km": 365, "horas": 12.50, "corridas": 24, "receita": 499.33, "combustivel": 129.49, "despesas_dia": 0.00, "taxas_app": 21.92, "aluguel": 150.00, "custo_real": 301.41, "lucro_real": 197.92, "lucro_caixa": 356.33, "pago_combustivel": 143.00, "ganho_km": 1.37, "ganho_hora": 39.95, "lucro_hora": 15.83}
+  {"data": "2026-12-01", "dia": "ter 01/12", "parcial": false, "km": 365, "horas": 12.50, "corridas": 24, "receita": 499.33, "combustivel": 144.26, "despesas_dia": 0.00, "taxas_app": 21.92, "aluguel": 150.00, "custo_real": 316.18, "lucro_real": 183.15, "lucro_caixa": 356.33, "pago_combustivel": 143.00, "ganho_km": 1.37, "ganho_hora": 39.95, "lucro_hora": 14.65}
 ]

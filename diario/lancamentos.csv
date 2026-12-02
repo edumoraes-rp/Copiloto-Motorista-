@@ -12,3 +12,8 @@ data;tipo;campo1;campo2;campo3;campo4
 01/12/2026;RECEITA;Atentiva;117,70;1
 01/12/2026;HORAS;12:30
 01/12/2026;FIM;43960
+# 02/12 (qua): saída no km 43.960 (km final de 01/12; a confirmar). Dia aberto.
+02/12/2026;INICIO;43960
+# Etanol 25,666 L a R$ 4,17 com desconto de R$ 8,99 (Posto Vinhedo, NFC-e 194216, 08:15, PIX). Tanque cheio (confirmado).
+02/12/2026;ABASTECIMENTO;98,04;25,666;44025;CHEIO;ETANOL
+02/12/2026;PARCIAL
