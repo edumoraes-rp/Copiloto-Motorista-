@@ -26,4 +26,6 @@ data;tipo;campo1;campo2;campo3;campo4
 03/12/2026;INICIO;44332
 # Etanol 24,096 L a R$ 4,15 com desconto de R$ 8,43 (Posto Aroeira, NFC-e 175965, 09:44, PIX). Abastecimento parcial.
 03/12/2026;ABASTECIMENTO;91,57;24,096;44460;PARCIAL;ETANOL
+# Etanol 31,33 L a R$ 4,15 com desconto de R$ 9,40 (Posto Samambaia, NFC-e 275116, 16:16, débito). Abastecimento parcial.
+03/12/2026;ABASTECIMENTO;120,61;31,33;44698;PARCIAL;ETANOL
 03/12/2026;PARCIAL
