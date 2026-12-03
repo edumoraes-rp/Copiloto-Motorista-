@@ -22,3 +22,6 @@ data;tipo;campo1;campo2;campo3;campo4
 02/12/2026;RECEITA;Atentiva;144,10;1
 02/12/2026;HORAS;12:00
 02/12/2026;FIM;44332
+# 03/12 (qui): saída no km 44.332 (mesmo km do fim de 02/12). Dia aberto.
+03/12/2026;INICIO;44332
+03/12/2026;PARCIAL
