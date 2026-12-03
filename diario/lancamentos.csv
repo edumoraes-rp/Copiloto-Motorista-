@@ -22,10 +22,14 @@ data;tipo;campo1;campo2;campo3;campo4
 02/12/2026;RECEITA;Atentiva;144,10;1
 02/12/2026;HORAS;12:00
 02/12/2026;FIM;44332
-# 03/12 (qui): saída no km 44.332 (mesmo km do fim de 02/12). Dia aberto.
+# 03/12 (qui): saída no km 44.332 (mesmo km do fim de 02/12); fim no km 44.760.
 03/12/2026;INICIO;44332
 # Etanol 24,096 L a R$ 4,15 com desconto de R$ 8,43 (Posto Aroeira, NFC-e 175965, 09:44, PIX). Abastecimento parcial.
 03/12/2026;ABASTECIMENTO;91,57;24,096;44460;PARCIAL;ETANOL
 # Etanol 31,33 L a R$ 4,15 com desconto de R$ 9,40 (Posto Samambaia, NFC-e 275116, 16:16, débito). Abastecimento parcial.
 03/12/2026;ABASTECIMENTO;120,61;31,33;44698;PARCIAL;ETANOL
-03/12/2026;PARCIAL
+03/12/2026;RECEITA;Uber;381,23;22
+03/12/2026;RECEITA;Atentiva;248,00;1
+03/12/2026;RECEITA;Particular;58,00;2
+# Horas de 03/12 a informar.
+03/12/2026;FIM;44760
