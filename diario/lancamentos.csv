@@ -39,5 +39,5 @@ data;tipo;campo1;campo2;campo3;campo4
 04/12/2026;ABASTECIMENTO;92,05;24,096;45022;PARCIAL;ETANOL
 04/12/2026;RECEITA;Uber;667,52;39
 04/12/2026;RECEITA;Particular;45,00;2
-# Km final de 04/12 provisório (abastecimento das 15:21, 45.022); será o km inicial de 05/12. Horas a informar.
-04/12/2026;FIM;45022
+# Horas de 04/12 a informar.
+04/12/2026;FIM;45129
