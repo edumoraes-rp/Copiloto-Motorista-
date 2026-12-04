@@ -10,7 +10,7 @@ Período: **01/12/2026 a 04/12/2026**, 4 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 1.130,29 |
 | **Lucro real** | **R$ 719,25** |
 | Margem (lucro ÷ receita) | 38,89% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 1.396,32 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 1.304,27 |
 
 | Indicador | Valor |
 |---|---:|
@@ -49,7 +49,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 453,22 |
+| Combustível | R$ 545,27 |
 
 ## Combustível
 
@@ -61,7 +61,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | 43.808 → 44.025 | etanol | 217 | 25,67 | 8,45 | R$ 3,89 | R$ 99,85 | R$ 0,46 |
 
 - Km depois do último tanque cheio usam 8,45 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 506,24 × pago na bomba R$ 453,22: o tanque gastou R$ 53,02 a mais do que foi reposto.
+- Combustível consumido R$ 506,24 × pago na bomba R$ 545,27: sobrou R$ 39,03 de combustível no tanque para os próximos dias.
 - Taxas de app: geradas pela receita R$ 24,05, debitadas R$ 0,00 (R$ 24,05 ainda vão ser debitados)
 - Km fora do expediente: 11 km (custo R$ 4,78), não entram no lucro do trabalho.
 
@@ -81,7 +81,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | ter 01/12/2026 | 365 | 12h30 | 24 | R$ 499,33 | R$ 316,18 | R$ 183,15 | R$ 1,37 | R$ 14,65 | R$ 356,33 |
 | qua 02/12/2026 | 372 | 12h00 | 40 | R$ 662,98 | R$ 320,74 | R$ 342,24 | R$ 1,78 | R$ 28,52 | R$ 564,94 |
 | qui 03/12/2026 | 428 | — | 25 | R$ 687,23 | R$ 343,37 | R$ 343,86 | R$ 1,61 | — | R$ 475,05 |
-| sex 04/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
+| sex 04/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -92,05 |
 
 ## Alertas
 
