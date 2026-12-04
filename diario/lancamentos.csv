@@ -33,3 +33,6 @@ data;tipo;campo1;campo2;campo3;campo4
 03/12/2026;RECEITA;Particular;58,00;2
 # Horas de 03/12 a informar.
 03/12/2026;FIM;44760
+# 04/12 (sex): saída no km 44.771 (11 km fora do expediente desde o fim de 03/12, 44.760). Dia aberto.
+04/12/2026;INICIO;44771
+04/12/2026;PARCIAL
