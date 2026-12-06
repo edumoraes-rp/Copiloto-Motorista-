@@ -41,3 +41,5 @@ data;tipo;campo1;campo2;campo3;campo4
 04/12/2026;RECEITA;Particular;45,00;2
 # Horas de 04/12 a informar.
 04/12/2026;FIM;45129
+# PENDENTE (aguardando saber se houve trabalho em 05 e 06/12): abastecimento de 06/12 às 15:28 (Posto Vinhedo, NFC-e 197681, débito): etanol 40,174 L a R$ 4,17 com desconto de R$ 14,87, no km 45.245. Tanque cheio (confirmado).
+# 06/12/2026;ABASTECIMENTO;152,66;40,174;45245;CHEIO;ETANOL
