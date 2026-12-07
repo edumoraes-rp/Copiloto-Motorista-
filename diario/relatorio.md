@@ -10,7 +10,7 @@ Período: **01/12/2026 a 07/12/2026**, 5 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 1.357,84 |
 | **Lucro real** | **R$ 1.204,22** |
 | Margem (lucro ÷ receita) | 47% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 1.864,13 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 1.737,28 |
 
 | Indicador | Valor |
 |---|---:|
@@ -49,7 +49,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 697,93 |
+| Combustível | R$ 824,78 |
 
 ## Combustível
 
@@ -60,9 +60,10 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | 43.414 → 43.808 | etanol | 394 | 36,76 | 10,72 | R$ 3,74 | R$ 137,48 | R$ 0,35 |
 | 43.808 → 44.025 | etanol | 217 | 25,67 | 8,45 | R$ 3,89 | R$ 99,85 | R$ 0,46 |
 | 44.025 → 45.245 | etanol | 1220 | 119,7 | 10,19 | R$ 3,82 | R$ 457,22 | R$ 0,37 |
+| 45.245 → 45.603 | etanol | 358 | 33,47 | 10,7 | R$ 3,80 | R$ 127,19 | R$ 0,36 |
 
-- Km depois do último tanque cheio usam 10,19 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 583,79 × pago na bomba R$ 697,93: sobrou R$ 114,14 de combustível no tanque para os próximos dias.
+- Km depois do último tanque cheio usam 10,7 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 583,79 × pago na bomba R$ 824,78: sobrou R$ 240,99 de combustível no tanque para os próximos dias.
 - Taxas de app: geradas pela receita R$ 24,05, debitadas R$ 0,00 (R$ 24,05 ainda vão ser debitados)
 - Km fora do expediente: 409 km (custo R$ 156,78), não entram no lucro do trabalho.
 
@@ -83,7 +84,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | qua 02/12/2026 | 372 | 12h00 | 40 | R$ 662,98 | R$ 297,09 | R$ 365,89 | R$ 1,78 | R$ 30,49 | R$ 564,94 |
 | qui 03/12/2026 | 428 | 13h00 | 25 | R$ 687,23 | R$ 310,40 | R$ 376,83 | R$ 1,61 | R$ 28,99 | R$ 475,05 |
 | sex 04/12/2026 | 358 | — | 41 | R$ 712,52 | R$ 284,17 | R$ 428,35 | R$ 1,99 | — | R$ 620,47 |
-| seg 07/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -152,66 |
+| seg 07/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -279,51 |
 
 ## Alertas
 

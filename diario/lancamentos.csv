@@ -46,4 +46,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 07/12 (seg): saída no km 45.527. Dia aberto.
 07/12/2026;INICIO;45527
 07/12/2026;ABASTECIMENTO;152,66;40,174;45245;CHEIO;ETANOL
+# Etanol 33,471 L a R$ 4,19 com desconto de R$ 13,39 (Posto Firenze, NFC-e 219585, 14:36, 99Abastece dinheiro). Tanque cheio (confirmado).
+07/12/2026;ABASTECIMENTO;126,85;33,471;45603;CHEIO;ETANOL
 07/12/2026;PARCIAL
