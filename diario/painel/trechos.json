@@ -1,4 +1,5 @@
 [
   {"trecho": "43414-43808", "km_inicio": 43414, "km_fim": 43808, "combustivel": "etanol", "km": 394, "litros": 36.76, "km_por_litro": 10.72, "preco_litro": 3.74, "custo": 137.48, "custo_km": 0.35},
-  {"trecho": "43808-44025", "km_inicio": 43808, "km_fim": 44025, "combustivel": "etanol", "km": 217, "litros": 25.67, "km_por_litro": 8.45, "preco_litro": 3.89, "custo": 99.85, "custo_km": 0.46}
+  {"trecho": "43808-44025", "km_inicio": 43808, "km_fim": 44025, "combustivel": "etanol", "km": 217, "litros": 25.67, "km_por_litro": 8.45, "preco_litro": 3.89, "custo": 99.85, "custo_km": 0.46},
+  {"trecho": "44025-45245", "km_inicio": 44025, "km_fim": 45245, "combustivel": "etanol", "km": 1220, "litros": 119.70, "km_por_litro": 10.19, "preco_litro": 3.82, "custo": 457.22, "custo_km": 0.37}
 ]
