@@ -19,5 +19,4 @@ manutencao_por_km = 0
 dias_trabalhados_mes = 22
 meta_receita_dia = 700,00
 
-# 99, plano Taxa 0%: cobra R$ 52,99 a cada R$ 600 de corridas (= 8,83% da receita da 99).
-taxa_app = 99 ; 52,99 ; 600
+# 99, plano Taxa 0%: a taxa entra só no dia em que a 99 cobra (DESPESA;TAXA_APP), a pedido do Eduardo.

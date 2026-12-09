@@ -7,9 +7,9 @@ Período: **01/11/2026 a 30/11/2026**, 20 dia(s) trabalhado(s)
 | | Valor |
 |---|---:|
 | Receita bruta | R$ 11.370,48 |
-| Custo real (combustível + operacionais + manutenção + fixos) | R$ 6.253,58 |
-| **Lucro real** | **R$ 5.116,90** |
-| Margem (lucro ÷ receita) | 45% |
+| Custo real (combustível + operacionais + manutenção + fixos) | R$ 6.204,73 |
+| **Lucro real** | **R$ 5.165,75** |
+| Margem (lucro ÷ receita) | 45,43% |
 | Lucro de caixa (receita − tudo que foi pago) | R$ 7.823,75 |
 
 | Indicador | Valor |
@@ -19,11 +19,11 @@ Período: **01/11/2026 a 30/11/2026**, 20 dia(s) trabalhado(s)
 | Corridas | 441 (ticket médio R$ 25,78) |
 | Ganho por km | R$ 1,31 |
 | Custo por km | R$ 0,72 |
-| Lucro por km | R$ 0,59 |
+| Lucro por km | R$ 0,60 |
 | Ganho por hora | R$ 54,34 |
-| Lucro por hora | R$ 25,81 |
+| Lucro por hora | R$ 25,95 |
 | Receita média por dia | R$ 568,52 |
-| Lucro real médio por dia | R$ 255,84 |
+| Lucro real médio por dia | R$ 258,29 |
 | Melhor dia | dom 22/11/2026: R$ 846,29 |
 | Pior dia | ter 17/11/2026: R$ -221,16 |
 
@@ -35,7 +35,7 @@ Não entram nas médias, no ganho por km/hora nem na meta.
 |---|---|---:|
 | 10/11/2026 | Venda de peptídeo | R$ 1.000,00 |
 
-- Lucro real das corridas R$ 5.116,90 + extras R$ 1.000,00 = **resultado total R$ 6.116,90**
+- Lucro real das corridas R$ 5.165,75 + extras R$ 1.000,00 = **resultado total R$ 6.165,75**
 
 ## Receita por app
 
@@ -51,8 +51,7 @@ Não entram nas médias, no ganho por km/hora nem na meta.
 | Custo | Valor | Por km |
 |---|---:|---:|
 | Combustível consumido (R$ 0,35/km) | R$ 3.012,80 | R$ 0,35 |
-| Despesas do dia a dia | R$ 85,95 | R$ 0,01 |
-| Taxas de app (99 8,83% da receita) | R$ 154,83 | R$ 0,02 |
+| Despesas do dia a dia | R$ 191,93 | R$ 0,02 |
 | Custos fixos rateados (R$ 150,00/dia) | R$ 3.000,00 | R$ 0,35 |
 
 Pagamentos lançados (o que saiu do bolso):
@@ -92,43 +91,42 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 
 - Km depois do último tanque cheio usam 10,51 km/L (último consumo medido com etanol) até a próxima medição
 - Combustível consumido R$ 3.012,80 × pago na bomba R$ 3.354,80: sobrou R$ 342,00 de combustível no tanque para os próximos dias.
-- Taxas de app: geradas pela receita R$ 154,83, debitadas R$ 105,98 (R$ 48,85 ainda vão ser debitados)
 - Km fora do expediente: 1414 km (custo R$ 492,67), não entram no lucro do trabalho.
 
 ## Planejamento
 
 - Custos fixos: R$ 3.300,00/mês = R$ 150,00 por dia trabalhado (22 dias/mês)
-- **Ponto de equilíbrio:** faturar pelo menos **R$ 312,68 por dia** (rodando ~432,35 km) para não ter prejuízo
+- **Ponto de equilíbrio:** faturar pelo menos **R$ 310,24 por dia** (rodando ~432,35 km) para não ter prejuízo
 - **Valor mínimo por km:** R$ 0,72. Abaixo disso, na média, o dia dá prejuízo
 - **Meta de receita R$ 700,00/dia:** média atual R$ 568,52 (81,22% da meta); 5 de 20 dia(s) bateram a meta
-- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 387,32/dia, **R$ 8.521,06/mês**
+- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 389,76/dia, **R$ 8.574,80/mês**
 - **Meta do mês com as receitas extras:** feito R$ 12.370,48 de R$ 15.400,00 (corridas R$ 11.370,48 + extras R$ 1.000,00); faltam R$ 3.029,52 em 2 dias = **R$ 1.514,76 por dia**
-- Projeção do mês no ritmo atual: receita R$ 12.507,53, lucro real **R$ 5.628,58**
+- Projeção do mês no ritmo atual: receita R$ 12.507,53, lucro real **R$ 5.682,32**
 
 ## Dia a dia
 
 | Dia | Km | Horas | Corridas | Receita | Custo real | Lucro real | R$/km | Lucro/hora | Caixa |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | dom 01/11/2026 | 167 | 2h00 | 2 | R$ 134,20 | R$ 220,98 | R$ -86,78 | R$ 0,80 | R$ -43,39 | R$ 134,20 |
-| seg 02/11/2026 | 855 | 16h50 | 12 | R$ 984,26 | R$ 460,41 | R$ 523,85 | R$ 1,15 | R$ 31,12 | R$ 833,46 |
-| ter 03/11/2026 | 347 | 11h40 | 34 | R$ 527,37 | R$ 278,17 | R$ 249,20 | R$ 1,52 | R$ 21,36 | R$ 387,57 |
-| qua 04/11/2026 | 365 | 11h00 | 42 | R$ 501,48 | R$ 294,66 | R$ 206,82 | R$ 1,37 | R$ 18,80 | R$ 284,95 |
-| qui 05/11/2026 | 246 | 10h24 | 24 | R$ 273,52 | R$ 237,82 | R$ 35,70 | R$ 1,11 | R$ 3,43 | R$ 182,09 |
-| sex 06/11/2026 | 457 | 14h00 | 30 | R$ 618,31 | R$ 297,21 | R$ 321,10 | R$ 1,35 | R$ 22,94 | R$ 526,06 |
-| seg 09/11/2026 | 440 | 12h45 | 24 | R$ 758,62 | R$ 308,65 | R$ 449,97 | R$ 1,72 | R$ 35,29 | R$ 626,82 |
-| ter 10/11/2026 | 318 | 12h45 | 32 | R$ 500,97 | R$ 286,57 | R$ 214,40 | R$ 1,58 | R$ 16,82 | R$ 308,90 |
-| qui 12/11/2026 | 252 | 8h00 | 36 | R$ 479,62 | R$ 241,50 | R$ 238,12 | R$ 1,90 | R$ 29,77 | R$ 218,42 |
-| seg 16/11/2026 | 334 | 11h00 | 35 | R$ 558,88 | R$ 292,95 | R$ 265,93 | R$ 1,67 | R$ 24,18 | R$ 273,41 |
+| seg 02/11/2026 | 855 | 16h50 | 12 | R$ 984,26 | R$ 456,97 | R$ 527,29 | R$ 1,15 | R$ 31,32 | R$ 833,46 |
+| ter 03/11/2026 | 347 | 11h40 | 34 | R$ 527,37 | R$ 276,29 | R$ 251,08 | R$ 1,52 | R$ 21,52 | R$ 387,57 |
+| qua 04/11/2026 | 365 | 11h00 | 42 | R$ 501,48 | R$ 322,86 | R$ 178,62 | R$ 1,37 | R$ 16,24 | R$ 284,95 |
+| qui 05/11/2026 | 246 | 10h24 | 24 | R$ 273,52 | R$ 227,18 | R$ 46,34 | R$ 1,11 | R$ 4,46 | R$ 182,09 |
+| sex 06/11/2026 | 457 | 14h00 | 30 | R$ 618,31 | R$ 293,38 | R$ 324,93 | R$ 1,35 | R$ 23,21 | R$ 526,06 |
+| seg 09/11/2026 | 440 | 12h45 | 24 | R$ 758,62 | R$ 291,03 | R$ 467,59 | R$ 1,72 | R$ 36,67 | R$ 626,82 |
+| ter 10/11/2026 | 318 | 12h45 | 32 | R$ 500,97 | R$ 331,92 | R$ 169,05 | R$ 1,58 | R$ 13,26 | R$ 308,90 |
+| qui 12/11/2026 | 252 | 8h00 | 36 | R$ 479,62 | R$ 235,69 | R$ 243,93 | R$ 1,90 | R$ 30,49 | R$ 218,42 |
+| seg 16/11/2026 | 334 | 11h00 | 35 | R$ 558,88 | R$ 284,11 | R$ 274,77 | R$ 1,67 | R$ 24,98 | R$ 273,41 |
 | ter 17/11/2026 | 376 | — | 11 | R$ 68,23 | R$ 289,39 | R$ -221,16 | R$ 0,18 | — | R$ 68,23 |
-| qua 18/11/2026 | 296 | — | 32 | R$ 477,75 | R$ 281,81 | R$ 195,94 | R$ 1,61 | — | R$ 387,22 |
-| qui 19/11/2026 | 772 | 12h00 | 13 | R$ 859,18 | R$ 419,76 | R$ 439,42 | R$ 1,11 | R$ 36,62 | R$ 544,02 |
+| qua 18/11/2026 | 296 | — | 32 | R$ 477,75 | R$ 259,73 | R$ 218,02 | R$ 1,61 | — | R$ 387,22 |
+| qui 19/11/2026 | 772 | 12h00 | 13 | R$ 859,18 | R$ 412,10 | R$ 447,08 | R$ 1,11 | R$ 37,26 | R$ 544,02 |
 | sex 20/11/2026 | 111 | 3h00 | 2 | R$ 217,20 | R$ 186,85 | R$ 30,35 | R$ 1,96 | R$ 10,12 | R$ 117,20 |
 | dom 22/11/2026 | 1288 | 16h49 | 1 | R$ 1.524,50 | R$ 678,21 | R$ 846,29 | R$ 1,18 | R$ 50,32 | R$ 903,63 |
-| seg 23/11/2026 | 318 | 10h00 | 19 | R$ 425,07 | R$ 269,51 | R$ 155,56 | R$ 1,34 | R$ 15,56 | R$ 287,03 |
-| qua 25/11/2026 | 487 | 13h00 | 14 | R$ 717,41 | R$ 296,46 | R$ 420,95 | R$ 1,47 | R$ 32,38 | R$ 427,76 |
-| qui 26/11/2026 | 535 | 10h00 | 14 | R$ 629,69 | R$ 331,33 | R$ 298,36 | R$ 1,18 | R$ 29,84 | R$ 483,32 |
-| sex 27/11/2026 | 259 | 10h00 | 32 | R$ 438,47 | R$ 260,32 | R$ 178,15 | R$ 1,69 | R$ 17,82 | R$ 303,12 |
-| seg 30/11/2026 | 424 | 14h00 | 32 | R$ 675,75 | R$ 321,03 | R$ 354,72 | R$ 1,59 | R$ 25,34 | R$ 526,34 |
+| seg 23/11/2026 | 318 | 10h00 | 19 | R$ 425,07 | R$ 262,77 | R$ 162,30 | R$ 1,34 | R$ 16,23 | R$ 287,03 |
+| qua 25/11/2026 | 487 | 13h00 | 14 | R$ 717,41 | R$ 293,14 | R$ 424,27 | R$ 1,47 | R$ 32,64 | R$ 427,76 |
+| qui 26/11/2026 | 535 | 10h00 | 14 | R$ 629,69 | R$ 330,12 | R$ 299,57 | R$ 1,18 | R$ 29,96 | R$ 483,32 |
+| sex 27/11/2026 | 259 | 10h00 | 32 | R$ 438,47 | R$ 252,81 | R$ 185,66 | R$ 1,69 | R$ 18,57 | R$ 303,12 |
+| seg 30/11/2026 | 424 | 14h00 | 32 | R$ 675,75 | R$ 299,21 | R$ 376,54 | R$ 1,59 | R$ 26,90 | R$ 526,34 |
 
 ## Alertas
 
