@@ -55,8 +55,11 @@ data;tipo;campo1;campo2;campo3;campo4
 07/12/2026;HORAS;14:30
 07/12/2026;FIM;45722
 # 08/12: sem trabalho (confirmado). 94 km (45.722 → 45.816) fora do expediente.
-# 09/12 (qua): saída no km 45.816. Dia aberto.
+# 09/12 (qua): saída no km 45.816; 12h30 trabalhadas; fim no km 46.144.
 09/12/2026;INICIO;45816
 # Etanol 22,884 L a R$ 4,37 com desconto de R$ 12,59 (Posto Flórida, NFC-e 209877, 09:01, débito). Parcial.
 09/12/2026;ABASTECIMENTO;87,41;22,884;45922;PARCIAL;ETANOL
-09/12/2026;PARCIAL
+09/12/2026;RECEITA;Uber;475,93;31
+09/12/2026;RECEITA;99;132,94;11
+09/12/2026;HORAS;12:30
+09/12/2026;FIM;46144
