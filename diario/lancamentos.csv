@@ -54,3 +54,5 @@ data;tipo;campo1;campo2;campo3;campo4
 07/12/2026;RECEITA;Atentiva;95,70;1
 07/12/2026;HORAS;14:30
 07/12/2026;FIM;45722
+# PENDENTE (aguardando 08/12 e saída de 09/12): abastecimento de 09/12 às 09:01 (Posto Flórida, NFC-e 209877, débito): etanol 22,884 L a R$ 4,37 com desconto de R$ 12,59, no km 45.922. Parcial.
+# 09/12/2026;ABASTECIMENTO;87,41;22,884;45922;PARCIAL;ETANOL
