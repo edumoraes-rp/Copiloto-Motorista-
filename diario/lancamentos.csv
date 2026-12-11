@@ -72,8 +72,12 @@ data;tipo;campo1;campo2;campo3;campo4
 10/12/2026;RECEITA;Particular;25,00;1
 10/12/2026;HORAS;8:00
 10/12/2026;FIM;46387
-# 11/12 (sex): saída no km 46.387 (mesmo km do fim de 10/12). Dia aberto.
+# 11/12 (sex): saída no km 46.387; 13h; fim no km 46.757.
 11/12/2026;INICIO;46387
 # Etanol 41,03 L a R$ 4,37 com desconto de R$ 22,97 (Posto Deck Fiusa, NFC-e 185495, 13:16, dinheiro). Tanque cheio (confirmado).
 11/12/2026;ABASTECIMENTO;156,33;41,03;46578;CHEIO;ETANOL
-11/12/2026;PARCIAL
+11/12/2026;RECEITA;Particular;15,00;1
+11/12/2026;RECEITA;99;26,40;3
+11/12/2026;RECEITA;Uber;637,61;36
+11/12/2026;HORAS;13:00
+11/12/2026;FIM;46757
