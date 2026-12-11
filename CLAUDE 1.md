@@ -91,3 +91,4 @@ Sugestão: o motor de cálculo e a lógica do diário podem ser desenvolvidos e 
 - Painel visual (dashboard): https://claude.ai/artifact/3QRUbw2Lrit1NExaz997WE. `gradle :gestor:run` gera `diario/painel/{dias,apps,perfil}.json`; para atualizar o painel, subir esses JSON como arquivos do painel e trocar a `url` de cada fonte. A página fica em `diario/painel/index.html`.
 - Pedido do Eduardo: ao concluir cada atualização do diário/painel, sempre terminar a resposta com o atalho do painel: https://claude.ai/artifact/3QRUbw2Lrit1NExaz997WE
 - Meses fechados ficam em `diario/AAAA-MM/` (lançamentos, perfil, relatório e JSON do painel). `diario/lancamentos.csv` é sempre o mês corrente; começa com `TANQUE_CHEIO` do último tanque cheio do mês anterior.
+- Dez/2026: devolução do HB20S da Movida prevista para 21/12; audiência em 16/12 pode devolver o carro próprio do Eduardo (custo fixo cairia de R$ 3.300 para ~R$ 2.000/mês). Só atualizar o perfil depois que ele confirmar.
