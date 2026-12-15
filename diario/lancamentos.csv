@@ -82,5 +82,15 @@ data;tipo;campo1;campo2;campo3;campo4
 11/12/2026;HORAS;13:00
 11/12/2026;FIM;46757
 # 12/12: sem pagamento de aluguel da Movida neste mês (informado pelo Eduardo); próximo vencimento em 12/01/2027.
-# PENDENTE para o caixa de 14/12 (a pedido): abastecimento de 13/12 às 19:32 (Posto Deck Fiusa, NFC-e 186879, PIX): etanol 35,831 L a R$ 4,37 com desconto de R$ 20,07, no km 46.946. Tanque cheio (confirmado).
-# 14/12/2026;ABASTECIMENTO;136,51;35,831;46946;CHEIO;ETANOL
+# 12 e 13/12: sem fechamentos; considerados sem trabalho (a confirmar). 189 km (46.757 → 46.946) fora do expediente.
+# Abastecimento de 13/12 às 19:32 (Posto Deck Fiusa, NFC-e 186879, PIX): etanol 35,831 L a R$ 4,37 com desconto de R$ 20,07, no km 46.946. Tanque cheio (confirmado). Lançado em 14/12 a pedido.
+# 14/12 (seg): saída considerada no km 46.946 (a confirmar); fim no km 47.329. Horas não informadas.
+14/12/2026;INICIO;46946
+14/12/2026;ABASTECIMENTO;136,51;35,831;46946;CHEIO;ETANOL
+# Etanol 23,98 L a R$ 4,17 com desconto de R$ 7,43 (Posto Vinhedo, NFC-e 203826, 18:25, PIX), 57 km antes do fim (km 47.272). Parcial.
+14/12/2026;ABASTECIMENTO;92,57;23,98;47272;PARCIAL;ETANOL
+14/12/2026;RECEITA;Uber;398,33;17
+14/12/2026;RECEITA;99;319,78;18
+14/12/2026;RECEITA;Atentiva;44,00;1
+14/12/2026;RECEITA;Particular;15,00;1
+14/12/2026;FIM;47329
