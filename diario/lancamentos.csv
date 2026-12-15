@@ -99,4 +99,5 @@ data;tipo;campo1;campo2;campo3;campo4
 15/12/2026;INICIO;47329
 # Etanol 37,62 L a R$ 4,15 com desconto de R$ 10,91 (Posto Aroeira, NFC-e 183639, 10:46, dinheiro). Tanque cheio (confirmado).
 15/12/2026;ABASTECIMENTO;145,21;37,62;47488;CHEIO;ETANOL
+15/12/2026;DESPESA;TAXA_APP;51,99;99 - plano Taxa 0% (cobrança a cada R$ 600 de corridas na 99)
 15/12/2026;PARCIAL
