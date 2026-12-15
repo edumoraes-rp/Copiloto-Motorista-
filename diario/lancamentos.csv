@@ -95,3 +95,6 @@ data;tipo;campo1;campo2;campo3;campo4
 14/12/2026;RECEITA;Particular;15,00;1
 14/12/2026;HORAS;14:00
 14/12/2026;FIM;47329
+# 15/12 (ter): saída no km 47.329 (mesmo km do fim de 14/12). Dia aberto.
+15/12/2026;INICIO;47329
+15/12/2026;PARCIAL
