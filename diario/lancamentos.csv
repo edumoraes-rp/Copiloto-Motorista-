@@ -104,3 +104,6 @@ data;tipo;campo1;campo2;campo3;campo4
 15/12/2026;RECEITA;99;156,27;7
 15/12/2026;HORAS;9:10
 15/12/2026;FIM;47578
+# 16/12 (qua): saída no km 47.597 (19 km fora do expediente desde o fim de 15/12, 47.578). Dia aberto.
+16/12/2026;INICIO;47597
+16/12/2026;PARCIAL
