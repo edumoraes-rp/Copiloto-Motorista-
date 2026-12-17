@@ -8,5 +8,6 @@
   {"trecho": "46578-46946", "km_inicio": 46578, "km_fim": 46946, "combustivel": "etanol", "km": 368, "litros": 35.83, "km_por_litro": 10.27, "preco_litro": 3.81, "custo": 136.52, "custo_km": 0.37},
   {"trecho": "46946-47488", "km_inicio": 46946, "km_fim": 47488, "combustivel": "etanol", "km": 542, "litros": 61.60, "km_por_litro": 8.80, "preco_litro": 3.81, "custo": 234.69, "custo_km": 0.43},
   {"trecho": "47488-47909", "km_inicio": 47488, "km_fim": 47909, "combustivel": "etanol", "km": 421, "litros": 43.62, "km_por_litro": 9.65, "preco_litro": 3.86, "custo": 168.37, "custo_km": 0.40},
-  {"trecho": "47909-48073", "km_inicio": 47909, "km_fim": 48073, "combustivel": "etanol", "km": 164, "litros": 14.40, "km_por_litro": 11.39, "preco_litro": 0.00, "custo": 0.00, "custo_km": 0.00}
+  {"trecho": "47909-48073", "km_inicio": 47909, "km_fim": 48073, "combustivel": "etanol", "km": 164, "litros": 14.40, "km_por_litro": 11.39, "preco_litro": 0.00, "custo": 0.00, "custo_km": 0.00},
+  {"trecho": "48073-48412", "km_inicio": 48073, "km_fim": 48412, "combustivel": "etanol", "km": 339, "litros": 27.20, "km_por_litro": 12.46, "preco_litro": 3.86, "custo": 105.01, "custo_km": 0.31}
 ]
