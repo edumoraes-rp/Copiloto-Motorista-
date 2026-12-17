@@ -10,7 +10,7 @@ Período: **01/12/2026 a 17/12/2026**, 12 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 3.264,80 |
 | **Lucro real** | **R$ 3.387,68** |
 | Margem (lucro ÷ receita) | 50,92% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 5.014,87 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 4.959,29 |
 
 | Indicador | Valor |
 |---|---:|
@@ -48,7 +48,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 1.585,62 |
+| Combustível | R$ 1.641,20 |
 | Taxa de app | R$ 51,99 |
 
 ## Combustível
@@ -66,9 +66,10 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | 46.578 → 46.946 | etanol | 368 | 35,83 | 10,27 | R$ 3,81 | R$ 136,52 | R$ 0,37 |
 | 46.946 → 47.488 | etanol | 542 | 61,6 | 8,8 | R$ 3,81 | R$ 234,69 | R$ 0,43 |
 | 47.488 → 47.909 | etanol | 421 | 43,62 | 9,65 | R$ 3,86 | R$ 168,37 | R$ 0,40 |
+| 47.909 → 48.073 | etanol | 164 | 14,4 | 11,39 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
 
-- Km depois do último tanque cheio usam 9,65 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 1.412,81 × pago na bomba R$ 1.585,62: sobrou R$ 172,81 de combustível no tanque para os próximos dias.
+- Km depois do último tanque cheio usam 11,39 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 1.412,81 × pago na bomba R$ 1.641,20: sobrou R$ 228,39 de combustível no tanque para os próximos dias.
 - Km fora do expediente: 780 km (custo R$ 307,56), não entram no lucro do trabalho.
 
 ## Planejamento
@@ -95,7 +96,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | seg 14/12/2026 | 383 | 14h00 | 37 | R$ 762,11 | R$ 315,84 | R$ 446,27 | R$ 1,99 | R$ 31,88 | R$ 533,03 |
 | ter 15/12/2026 | 249 | 9h10 | 25 | R$ 407,12 | R$ 306,83 | R$ 100,29 | R$ 1,64 | R$ 10,94 | R$ 209,92 |
 | qua 16/12/2026 | 312 | 10h00 | 30 | R$ 541,34 | R$ 274,78 | R$ 266,56 | R$ 1,74 | R$ 26,66 | R$ 541,34 |
-| qui 17/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
+| qui 17/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ -55,58 |
 
 ## Alertas
 
