@@ -15,13 +15,13 @@ Período: **01/12/2026 a 16/12/2026**, 11 dia(s) trabalhado(s)
 | Indicador | Valor |
 |---|---:|
 | Km rodados | 3583 km (média 325,73 km/dia) |
-| Horas trabalhadas | 108h40 (média 12h04/dia) |
+| Horas trabalhadas | 118h40 (média 11h52/dia) |
 | Corridas | 354 (ticket médio R$ 18,79) |
 | Ganho por km | R$ 1,86 |
 | Custo por km | R$ 0,87 |
 | Lucro por km | R$ 0,99 |
-| Ganho por hora | R$ 49,68 |
-| Lucro por hora | R$ 26,16 |
+| Ganho por hora | R$ 50,06 |
+| Lucro por hora | R$ 26,20 |
 | Receita média por dia | R$ 604,77 |
 | Lucro real médio por dia | R$ 321,61 |
 | Melhor dia | seg 07/12/2026: R$ 540,83 |
@@ -94,12 +94,11 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | sex 11/12/2026 | 370 | 13h00 | 40 | R$ 679,01 | R$ 292,17 | R$ 386,84 | R$ 1,84 | R$ 29,76 | R$ 522,68 |
 | seg 14/12/2026 | 383 | 14h00 | 37 | R$ 762,11 | R$ 315,84 | R$ 446,27 | R$ 1,99 | R$ 31,88 | R$ 533,03 |
 | ter 15/12/2026 | 249 | 9h10 | 25 | R$ 407,12 | R$ 306,83 | R$ 100,29 | R$ 1,64 | R$ 10,94 | R$ 209,92 |
-| qua 16/12/2026 | 312 | — | 30 | R$ 541,34 | R$ 274,78 | R$ 266,56 | R$ 1,74 | — | R$ 360,32 |
+| qua 16/12/2026 | 312 | 10h00 | 30 | R$ 541,34 | R$ 274,78 | R$ 266,56 | R$ 1,74 | R$ 26,66 | R$ 360,32 |
 
 ## Alertas
 
 - 04/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
-- 16/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
 - 731 km rodados fora do expediente (entre um dia e outro): custo de R$ 288,24 que não é do trabalho.
 - Receita média de R$ 604,77/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 95,23).
 
