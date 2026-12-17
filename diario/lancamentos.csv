@@ -106,4 +106,6 @@ data;tipo;campo1;campo2;campo3;campo4
 15/12/2026;FIM;47578
 # 16/12 (qua): saída no km 47.597 (19 km fora do expediente desde o fim de 15/12, 47.578). Dia aberto.
 16/12/2026;INICIO;47597
+# Etanol 43,621 L a R$ 4,15, sem desconto (Auto Posto Quinhone e Yamaki, NF-e 16676, 16:00). Pago com "Cartão da Loja" em nome de W.TUR Locação de Veículos (a confirmar quem paga). Tanque cheio (confirmado).
+16/12/2026;ABASTECIMENTO;181,02;43,621;47909;CHEIO;ETANOL
 16/12/2026;PARCIAL
