@@ -113,5 +113,5 @@ data;tipo;campo1;campo2;campo3;campo4
 16/12/2026;RECEITA;Particular;15,00;1
 16/12/2026;RECEITA;Atentiva;44,00;1
 16/12/2026;HORAS;10:00
-# Km final de 16/12 provisório (abastecimento das 16:00, 47.909); será o km inicial de 17/12.
+# Km final de 16/12 = 47.909 (abastecimento das 16:00), a pedido; o que rodou depois foi uso particular.
 16/12/2026;FIM;47909
