@@ -108,4 +108,9 @@ data;tipo;campo1;campo2;campo3;campo4
 16/12/2026;INICIO;47597
 # Etanol 43,621 L a R$ 4,15, sem desconto (Auto Posto Quinhone e Yamaki, NF-e 16676, 16:00). Pago com "Cartão da Loja" em nome de W.TUR Locação de Veículos (a confirmar quem paga). Tanque cheio (confirmado).
 16/12/2026;ABASTECIMENTO;181,02;43,621;47909;CHEIO;ETANOL
-16/12/2026;PARCIAL
+16/12/2026;RECEITA;99;101,00;5
+16/12/2026;RECEITA;Uber;381,34;23
+16/12/2026;RECEITA;Particular;15,00;1
+16/12/2026;RECEITA;Atentiva;44,00;1
+# Km final de 16/12 provisório (abastecimento das 16:00, 47.909); horas a informar.
+16/12/2026;FIM;47909
