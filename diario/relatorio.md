@@ -1,31 +1,31 @@
 # Gestor de frota: HB20S 1.0 TGDI 2025/2026 flex (Movida)
 
-Período: **01/12/2026 a 16/12/2026**, 11 dia(s) trabalhado(s)
+Período: **01/12/2026 a 17/12/2026**, 12 dia(s) trabalhado(s)
 
 ## Resultado do período
 
 | | Valor |
 |---|---:|
 | Receita bruta | R$ 6.652,48 |
-| Custo real (combustível + operacionais + manutenção + fixos) | R$ 3.114,80 |
-| **Lucro real** | **R$ 3.537,68** |
-| Margem (lucro ÷ receita) | 53,18% |
+| Custo real (combustível + operacionais + manutenção + fixos) | R$ 3.264,80 |
+| **Lucro real** | **R$ 3.387,68** |
+| Margem (lucro ÷ receita) | 50,92% |
 | Lucro de caixa (receita − tudo que foi pago) | R$ 5.014,87 |
 
 | Indicador | Valor |
 |---|---:|
-| Km rodados | 3583 km (média 325,73 km/dia) |
+| Km rodados | 3583 km (média 298,58 km/dia) |
 | Horas trabalhadas | 118h40 (média 11h52/dia) |
 | Corridas | 354 (ticket médio R$ 18,79) |
 | Ganho por km | R$ 1,86 |
-| Custo por km | R$ 0,87 |
-| Lucro por km | R$ 0,99 |
+| Custo por km | R$ 0,91 |
+| Lucro por km | R$ 0,95 |
 | Ganho por hora | R$ 50,06 |
 | Lucro por hora | R$ 26,20 |
-| Receita média por dia | R$ 604,77 |
-| Lucro real médio por dia | R$ 321,61 |
+| Receita média por dia | R$ 554,37 |
+| Lucro real médio por dia | R$ 282,31 |
 | Melhor dia | seg 07/12/2026: R$ 540,83 |
-| Pior dia | qui 10/12/2026: R$ 88,89 |
+| Pior dia | qui 17/12/2026: R$ -150,00 |
 
 ## Receita por app
 
@@ -42,7 +42,7 @@ Período: **01/12/2026 a 16/12/2026**, 11 dia(s) trabalhado(s)
 |---|---:|---:|
 | Combustível consumido (R$ 0,39/km) | R$ 1.412,81 | R$ 0,39 |
 | Despesas do dia a dia | R$ 51,99 | R$ 0,01 |
-| Custos fixos rateados (R$ 150,00/dia) | R$ 1.650,00 | R$ 0,46 |
+| Custos fixos rateados (R$ 150,00/dia) | R$ 1.800,00 | R$ 0,50 |
 
 Pagamentos lançados (o que saiu do bolso):
 
@@ -69,16 +69,16 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 
 - Km depois do último tanque cheio usam 9,65 km/L (último consumo medido com etanol) até a próxima medição
 - Combustível consumido R$ 1.412,81 × pago na bomba R$ 1.585,62: sobrou R$ 172,81 de combustível no tanque para os próximos dias.
-- Km fora do expediente: 731 km (custo R$ 288,24), não entram no lucro do trabalho.
+- Km fora do expediente: 780 km (custo R$ 307,56), não entram no lucro do trabalho.
 
 ## Planejamento
 
 - Custos fixos: R$ 3.300,00/mês = R$ 150,00 por dia trabalhado (22 dias/mês)
-- **Ponto de equilíbrio:** faturar pelo menos **R$ 283,16 por dia** (rodando ~325,73 km) para não ter prejuízo
-- **Valor mínimo por km:** R$ 0,87. Abaixo disso, na média, o dia dá prejuízo
-- **Meta de receita R$ 700,00/dia:** média atual R$ 604,77 (86,4% da meta); 3 de 11 dia(s) bateram a meta
-- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 416,84/dia, **R$ 9.170,40/mês**
-- Projeção do mês no ritmo atual: receita R$ 13.304,96, lucro real **R$ 7.075,36**
+- **Ponto de equilíbrio:** faturar pelo menos **R$ 272,07 por dia** (rodando ~298,58 km) para não ter prejuízo
+- **Valor mínimo por km:** R$ 0,91. Abaixo disso, na média, o dia dá prejuízo
+- **Meta de receita R$ 700,00/dia:** média atual R$ 554,37 (79,2% da meta); 3 de 12 dia(s) bateram a meta
+- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 427,93/dia, **R$ 9.414,53/mês**
+- Projeção do mês no ritmo atual: receita R$ 12.196,21, lucro real **R$ 6.210,75**
 
 ## Dia a dia
 
@@ -95,10 +95,14 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | seg 14/12/2026 | 383 | 14h00 | 37 | R$ 762,11 | R$ 315,84 | R$ 446,27 | R$ 1,99 | R$ 31,88 | R$ 533,03 |
 | ter 15/12/2026 | 249 | 9h10 | 25 | R$ 407,12 | R$ 306,83 | R$ 100,29 | R$ 1,64 | R$ 10,94 | R$ 209,92 |
 | qua 16/12/2026 | 312 | 10h00 | 30 | R$ 541,34 | R$ 274,78 | R$ 266,56 | R$ 1,74 | R$ 26,66 | R$ 541,34 |
+| qui 17/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 150,00 | R$ -150,00 | — | — | R$ 0,00 |
 
 ## Alertas
 
 - 04/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
-- 731 km rodados fora do expediente (entre um dia e outro): custo de R$ 288,24 que não é do trabalho.
-- Receita média de R$ 604,77/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 95,23).
+- 17/12/2026: Falta o km final do dia.
+- 17/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
+- 17/12/2026: Nenhuma receita lançada.
+- 780 km rodados fora do expediente (entre um dia e outro): custo de R$ 307,56 que não é do trabalho.
+- Receita média de R$ 554,37/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 145,63).
 

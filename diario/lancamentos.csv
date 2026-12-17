@@ -115,3 +115,6 @@ data;tipo;campo1;campo2;campo3;campo4
 16/12/2026;HORAS;10:00
 # Km final de 16/12 = 47.909 (abastecimento das 16:00), a pedido; o que rodou depois foi uso particular.
 16/12/2026;FIM;47909
+# 17/12 (qui): saída no km 47.958 (49 km de uso particular desde o fim de 16/12, 47.909). Dia aberto.
+17/12/2026;INICIO;47958
+17/12/2026;PARCIAL
