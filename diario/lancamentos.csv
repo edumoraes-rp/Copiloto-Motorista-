@@ -125,5 +125,6 @@ data;tipo;campo1;campo2;campo3;campo4
 17/12/2026;ABASTECIMENTO;105,42;25,965;48752;CHEIO;ETANOL
 # Corrida particular Ribeirão -> São Paulo (GRU) ida e volta, combinada em R$ 1.200. Pedágios a lançar.
 17/12/2026;RECEITA;Particular;1200,00;1
+17/12/2026;DESPESA;PEDAGIO;185,20;Pedágios ida e volta Ribeirão - SP (GRU)
 17/12/2026;HORAS;13:30
 17/12/2026;FIM;48752
