@@ -130,3 +130,6 @@ data;tipo;campo1;campo2;campo3;campo4
 17/12/2026;DESPESA;PEDAGIO;185,20;Pedágios ida e volta Ribeirão - SP (GRU)
 17/12/2026;HORAS;13:30
 17/12/2026;FIM;48752
+# 18/12 (sex): saída no km 48.764 (12 km de uso particular desde o fim de 17/12, 48.752). Dia aberto.
+18/12/2026;INICIO;48764
+18/12/2026;PARCIAL
