@@ -117,7 +117,6 @@ data;tipo;campo1;campo2;campo3;campo4
 16/12/2026;FIM;47909
 # 17/12 (qui): saída no km 47.958 (49 km de uso particular desde o fim de 16/12, 47.909). Dia aberto.
 17/12/2026;INICIO;47958
-17/12/2026;PARCIAL
 # 17/12 11:02 Posto Vinhedo (Vila Tibério): 14,398 L x 4,37 = 62,92 - desc. 7,34 = 55,58 (PIX). Tanque cheio. Saída para SP (corrida particular combinada R$ 1.200).
 17/12/2026;ABASTECIMENTO;55,58;14,398;48073;CHEIO;ETANOL
 # 17/12 16:45 Posto Aeroporto (Rod. Hélio Smidt, Guarulhos): 27,203 L x 6,79 = 184,70 - desc. 70,72 = 113,98 (PIX). Tanque cheio na chegada a GRU (ida: 48.073 -> 48.412 = 339 km).
@@ -126,3 +125,5 @@ data;tipo;campo1;campo2;campo3;campo4
 17/12/2026;ABASTECIMENTO;105,42;25,965;48752;CHEIO;ETANOL
 # Corrida particular Ribeirão -> São Paulo (GRU) ida e volta, combinada em R$ 1.200. Pedágios a lançar.
 17/12/2026;RECEITA;Particular;1200,00;1
+17/12/2026;HORAS;13:30
+17/12/2026;FIM;48752
