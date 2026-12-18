@@ -122,3 +122,7 @@ data;tipo;campo1;campo2;campo3;campo4
 17/12/2026;ABASTECIMENTO;55,58;14,398;48073;CHEIO;ETANOL
 # 17/12 16:45 Posto Aeroporto (Rod. Hélio Smidt, Guarulhos): 27,203 L x 6,79 = 184,70 - desc. 70,72 = 113,98 (PIX). Tanque cheio na chegada a GRU (ida: 48.073 -> 48.412 = 339 km).
 17/12/2026;ABASTECIMENTO;113,98;27,203;48412;CHEIO;ETANOL
+# 17/12 22:06 Posto Vinhedo: 25,965 L x 4,37 = 113,47 - desc. 8,05 = 105,42 (PIX). Tanque cheio na volta (48.412 -> 48.752 = 340 km).
+17/12/2026;ABASTECIMENTO;105,42;25,965;48752;CHEIO;ETANOL
+# Corrida particular Ribeirão -> São Paulo (GRU) ida e volta, combinada em R$ 1.200. Pedágios a lançar.
+17/12/2026;RECEITA;Particular;1200,00;1
