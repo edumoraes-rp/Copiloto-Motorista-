@@ -80,8 +80,8 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 - Custos fixos: R$ 3.300,00/mês = R$ 150,00 por dia trabalhado (22 dias/mês)
 - **Ponto de equilíbrio:** faturar pelo menos **R$ 301,00 por dia** (rodando ~361,31 km) para não ter prejuízo
 - **Valor mínimo por km:** R$ 0,83. Abaixo disso, na média, o dia dá prejuízo
-- **Meta de receita R$ 640,00/dia:** média atual R$ 650,83 (101,69% da meta); 7 de 13 dia(s) bateram a meta
-- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 339,00/dia, **R$ 7.457,96/mês**
+- **Meta de receita R$ 700,00/dia:** média atual R$ 650,83 (92,98% da meta); 4 de 13 dia(s) bateram a meta
+- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 399,00/dia, **R$ 8.777,96/mês**
 - Projeção do mês no ritmo atual: receita R$ 14.318,36, lucro real **R$ 7.696,32**
 
 ## Dia a dia
@@ -107,4 +107,5 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 - 04/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
 - 17/12/2026: Km rodado muito alto (794 km): confira o hodômetro.
 - 792 km rodados fora do expediente (entre um dia e outro): custo de R$ 291,01 que não é do trabalho.
+- Receita média de R$ 650,83/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 49,17).
 
