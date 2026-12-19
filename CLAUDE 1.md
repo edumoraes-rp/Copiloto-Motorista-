@@ -96,4 +96,4 @@ Sugestão: o motor de cálculo e a lógica do diário podem ser desenvolvidos e 
   Custos mensais de referência (tela enviada por ele, base ~8.200 km/mês): combustível R$ 3.373,07 (R$ 0,41/km), financiamento R$ 2.724,00, depreciação R$ 880,00, manutenção R$ 822,70 (R$ 0,10/km), IPVA R$ 293,33, seguro R$ 180,00, limpeza R$ 150,00. Total R$ 8.423,10 (≈ R$ 383/dia em 22 dias).
   **Ajuste do Eduardo (19/12):** IPVA pago pela loja até jan/2028 (fora); depreciação fora do custo; + rastreador R$ 103/mês (parceria Atentiva); base de 9.000 km/mês.
   Perfil Onix a criar: fixos R$ 2.724 financiamento + R$ 180 seguro + R$ 150 limpeza + R$ 103 rastreador = R$ 3.157/mês (≈ R$ 143,50/dia em 22 dias); manutenção R$ 0,10/km; combustível medido pelos tanques (tela estima R$ 0,41/km).
-  Custo total previsto ≈ R$ 7.747/mês (≈ R$ 352/dia; ≈ R$ 0,86/km). Meta diária a confirmar com ele.
+  Custo total previsto ≈ R$ 7.747/mês (≈ R$ 352/dia; ≈ R$ 0,86/km). Objetivo dele: **R$ 7.000/mês de lucro real**, só segunda a sexta → meta do Onix ≈ R$ 670/dia de receita ((7.000 + 7.747) ÷ 22). Dez/2026 refeito com meta R$ 640/dia (22 dias úteis trabalháveis).

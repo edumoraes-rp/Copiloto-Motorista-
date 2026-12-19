@@ -15,8 +15,12 @@ fixo.mensal = Aluguel Movida ; 3300,00
 # A locação da Movida inclui todos os gastos do carro (manutenção, pneus, seguro, IPVA): sem reserva por km.
 manutencao_por_km = 0
 
-# 5 dias por semana ≈ 22 dias por mês (5 × 52 ÷ 12 = 21,7)
+# Dez/2026 (refeito em 19/12, a pedido): só segunda a sexta. Dezembro tem 23 dias úteis;
+# 08/12 não foi trabalhado, então o plano é 22 dias (13 feitos até 18/12 + 9 de 21 a 31/12).
 dias_trabalhados_mes = 22
-meta_receita_dia = 700,00
+# Objetivo: R$ 7.000 de lucro real no mês. Até 18/12: R$ 4.547,83 em 13 dias.
+# Faltam R$ 2.452,17 em 9 dias = R$ 272,46/dia de lucro + R$ 352,14/dia de custo (Onix, a partir de 21/12)
+# = R$ 624,60/dia de receita. Meta do mês = R$ 8.460,85 + 9 × 624,60 ≈ R$ 14.080 → R$ 640,00 × 22.
+meta_receita_dia = 640,00
 
 # 99, plano Taxa 0%: a taxa entra só no dia em que a 99 cobra (DESPESA;TAXA_APP), a pedido do Eduardo.
