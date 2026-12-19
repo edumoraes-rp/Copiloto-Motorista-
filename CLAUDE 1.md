@@ -92,3 +92,6 @@ Sugestão: o motor de cálculo e a lógica do diário podem ser desenvolvidos e 
 - Pedido do Eduardo: ao concluir cada atualização do diário/painel, sempre terminar a resposta com o atalho do painel: https://claude.ai/artifact/3QRUbw2Lrit1NExaz997WE
 - Meses fechados ficam em `diario/AAAA-MM/` (lançamentos, perfil, relatório e JSON do painel). `diario/lancamentos.csv` é sempre o mês corrente; começa com `TANQUE_CHEIO` do último tanque cheio do mês anterior.
 - Dez/2026: devolução do HB20S da Movida prevista para 21/12. Audiência de 16/12: o carro próprio ainda não voltou; manter o perfil da Movida até ele confirmar outra coisa.
+- 19/12/2026: o período da Movida já está pago (não lançar pagamento). Carro novo comprado: **Onix Plus 2025/2026**. Ao receber, ele manda o km inicial; aí criar perfil novo a partir dessa data.
+  Custos mensais de referência (tela enviada por ele, base ~8.200 km/mês): combustível R$ 3.373,07 (R$ 0,41/km), financiamento R$ 2.724,00, depreciação R$ 880,00, manutenção R$ 822,70 (R$ 0,10/km), IPVA R$ 293,33, seguro R$ 180,00, limpeza R$ 150,00. Total R$ 8.423,10 (≈ R$ 383/dia em 22 dias).
+  Fixos em dinheiro = R$ 3.347,33/mês (≈ R$ 152/dia) + depreciação R$ 880 (≈ R$ 40/dia). Meta sugerida com o Onix: R$ 750/dia (não aplicar até ele confirmar).
