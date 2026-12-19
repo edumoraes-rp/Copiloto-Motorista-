@@ -94,4 +94,6 @@ Sugestão: o motor de cálculo e a lógica do diário podem ser desenvolvidos e 
 - Dez/2026: devolução do HB20S da Movida prevista para 21/12. Audiência de 16/12: o carro próprio ainda não voltou; manter o perfil da Movida até ele confirmar outra coisa.
 - 19/12/2026: o período da Movida já está pago (não lançar pagamento). Carro novo comprado: **Onix Plus 2025/2026**. Ao receber, ele manda o km inicial; aí criar perfil novo a partir dessa data.
   Custos mensais de referência (tela enviada por ele, base ~8.200 km/mês): combustível R$ 3.373,07 (R$ 0,41/km), financiamento R$ 2.724,00, depreciação R$ 880,00, manutenção R$ 822,70 (R$ 0,10/km), IPVA R$ 293,33, seguro R$ 180,00, limpeza R$ 150,00. Total R$ 8.423,10 (≈ R$ 383/dia em 22 dias).
-  Fixos em dinheiro = R$ 3.347,33/mês (≈ R$ 152/dia) + depreciação R$ 880 (≈ R$ 40/dia). Meta sugerida com o Onix: R$ 750/dia (não aplicar até ele confirmar).
+  **Ajuste do Eduardo (19/12):** IPVA pago pela loja até jan/2028 (fora); depreciação fora do custo; + rastreador R$ 103/mês (parceria Atentiva); base de 9.000 km/mês.
+  Perfil Onix a criar: fixos R$ 2.724 financiamento + R$ 180 seguro + R$ 150 limpeza + R$ 103 rastreador = R$ 3.157/mês (≈ R$ 143,50/dia em 22 dias); manutenção R$ 0,10/km; combustível medido pelos tanques (tela estima R$ 0,41/km).
+  Custo total previsto ≈ R$ 7.747/mês (≈ R$ 352/dia; ≈ R$ 0,86/km). Meta diária a confirmar com ele.
