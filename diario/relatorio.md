@@ -57,23 +57,24 @@ Pagamentos lançados (o que saiu do bolso):
 
 Consumo medido entre tanques cheios (cada trecho paga o combustível que estava no tanque):
 
-| Trecho (km) | Combustível | Km | Litros | Km/L | R$/L | Custo | R$/km |
-|---|---|---:|---:|---:|---:|---:|---:|
-| 43.414 → 43.808 | etanol | 394 | 36,76 | 10,72 | R$ 3,74 | R$ 137,48 | R$ 0,35 |
-| 43.808 → 44.025 | etanol | 217 | 25,67 | 8,45 | R$ 3,89 | R$ 99,85 | R$ 0,46 |
-| 44.025 → 45.245 | etanol | 1220 | 119,7 | 10,19 | R$ 3,82 | R$ 457,22 | R$ 0,37 |
-| 45.245 → 45.603 | etanol | 358 | 33,47 | 10,7 | R$ 3,80 | R$ 127,19 | R$ 0,36 |
-| 45.603 → 46.186 | etanol | 583 | 60,56 | 9,63 | R$ 3,79 | R$ 229,53 | R$ 0,39 |
-| 46.186 → 46.578 | etanol | 392 | 41,03 | 9,55 | R$ 3,79 | R$ 155,50 | R$ 0,40 |
-| 46.578 → 46.946 | etanol | 368 | 35,83 | 10,27 | R$ 3,81 | R$ 136,52 | R$ 0,37 |
-| 46.946 → 47.488 | etanol | 542 | 61,6 | 8,8 | R$ 3,81 | R$ 234,69 | R$ 0,43 |
-| 47.488 → 47.909 | etanol | 421 | 43,62 | 9,65 | R$ 3,86 | R$ 168,37 | R$ 0,40 |
-| 47.909 → 48.073 | etanol | 164 | 14,4 | 11,39 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
-| 48.073 → 48.412 | etanol | 339 | 27,2 | 12,46 | R$ 3,86 | R$ 105,01 | R$ 0,31 |
-| 48.412 → 48.752 | etanol | 340 | 25,96 | 13,09 | R$ 4,19 | R$ 108,79 | R$ 0,32 |
-| 48.752 → 49.166 | etanol | 414 | 38,02 | 10,89 | R$ 4,06 | R$ 154,36 | R$ 0,37 |
+| Carro | Trecho (km) | Combustível | Km | Litros | Km/L | R$/L | Custo | R$/km |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 43.414 → 43.808 | etanol | 394 | 36,76 | 10,72 | R$ 3,74 | R$ 137,48 | R$ 0,35 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 43.808 → 44.025 | etanol | 217 | 25,67 | 8,45 | R$ 3,89 | R$ 99,85 | R$ 0,46 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 44.025 → 45.245 | etanol | 1220 | 119,7 | 10,19 | R$ 3,82 | R$ 457,22 | R$ 0,37 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 45.245 → 45.603 | etanol | 358 | 33,47 | 10,7 | R$ 3,80 | R$ 127,19 | R$ 0,36 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 45.603 → 46.186 | etanol | 583 | 60,56 | 9,63 | R$ 3,79 | R$ 229,53 | R$ 0,39 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 46.186 → 46.578 | etanol | 392 | 41,03 | 9,55 | R$ 3,79 | R$ 155,50 | R$ 0,40 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 46.578 → 46.946 | etanol | 368 | 35,83 | 10,27 | R$ 3,81 | R$ 136,52 | R$ 0,37 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 46.946 → 47.488 | etanol | 542 | 61,6 | 8,8 | R$ 3,81 | R$ 234,69 | R$ 0,43 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 47.488 → 47.909 | etanol | 421 | 43,62 | 9,65 | R$ 3,86 | R$ 168,37 | R$ 0,40 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 47.909 → 48.073 | etanol | 164 | 14,4 | 11,39 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 48.073 → 48.412 | etanol | 339 | 27,2 | 12,46 | R$ 3,86 | R$ 105,01 | R$ 0,31 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 48.412 → 48.752 | etanol | 340 | 25,96 | 13,09 | R$ 4,19 | R$ 108,79 | R$ 0,32 |
+| HB20S 1.0 TGDI 2025/2026 flex (Movida) | 48.752 → 49.166 | etanol | 414 | 38,02 | 10,89 | R$ 4,06 | R$ 154,36 | R$ 0,37 |
+| Onix Plus 1.0 MT 2025/2026 flex | 56.450 → 56.871 | etanol | 421 | 37,71 | 11,16 | R$ 4,07 | R$ 153,48 | R$ 0,36 |
 
-- Onix Plus 1.0 MT 2025/2026 flex: consumo ainda não medido; usando 9,5 km/L a R$ 3,90/L (R$ 0,41/km) até o segundo tanque cheio
+- Km depois do último tanque cheio usam 11,16 km/L (último consumo medido com etanol) até a próxima medição
 - Combustível consumido R$ 1.745,93 × pago na bomba R$ 2.159,19: sobrou R$ 413,26 de combustível no tanque para os próximos dias.
 - Reserva de manutenção: acumulou R$ 0,00, saldo R$ 0,00 (separe esse valor; ele paga óleo, pneus e freios).
 - Km fora do expediente: 792 km (custo R$ 294,40), não entram no lucro do trabalho.
@@ -113,6 +114,5 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 - 21/12/2026: Falta a hora de início ou de fim: sem ganho por hora.
 - 21/12/2026: Nenhuma receita lançada.
 - 792 km rodados fora do expediente (entre um dia e outro): custo de R$ 294,40 que não é do trabalho.
-- Consumo real ainda não medido: anote litros, km do hodômetro e 'CHEIO' em pelo menos dois abastecimentos de tanque cheio.
 - Receita média de R$ 604,35/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 95,65).
 

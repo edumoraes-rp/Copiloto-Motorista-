@@ -148,4 +148,6 @@ data;tipo;campo1;campo2;campo3;campo4
 21/12/2026;CARRO;onix
 # Auto Posto Flórida (Av. Independência), 07:08: 34,69 L x 4,57 = 158,53 - desc. 17,34 = 141,19 (débito). Primeiro tanque cheio do Onix.
 21/12/2026;ABASTECIMENTO;141,19;34,69;56450;CHEIO;ETANOL
+# Auto Posto Quinhone e Yamaki (Lagoinha), 16:47: 37,71 L x 4,35 = 164,04, pago pelo pai (cartão W.TUR). Sem custo: só para medir o consumo.
+21/12/2026;ABASTECIMENTO;0,00;37,71;56871;CHEIO;ETANOL
 21/12/2026;PARCIAL
