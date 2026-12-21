@@ -139,7 +139,11 @@ data;tipo;campo1;campo2;campo3;campo4
 18/12/2026;RECEITA;Atentiva;151,80;1
 18/12/2026;HORAS;8:00
 18/12/2026;FIM;49084
-# 21/12 (seg): primeiro dia com o Onix Plus (HB20S da Movida devolvido; último km lançado do HB20S: 49.084).
+# Devolução do HB20S à Movida em 21/12 no km 49.166 (82 km de uso particular depois de 18/12), com tanque completado:
+# Posto Samambaia (Vila Paratodos), 21/12 14:15: 38,02 L x 4,35 = 165,38 - desc. 7,98 = 157,40 (dinheiro). Fecha o último trecho de consumo do HB20S.
+# Lançado em 18/12 (último dia de trabalho do HB20S) para ficar no hodômetro do HB20S; o pagamento foi em 21/12.
+18/12/2026;ABASTECIMENTO;157,40;38,02;49166;CHEIO;ETANOL
+# 21/12 (seg): primeiro dia com o Onix Plus (HB20S da Movida devolvido no km 49.166).
 21/12/2026;INICIO;56388
 21/12/2026;CARRO;onix
 # Auto Posto Flórida (Av. Independência), 07:08: 34,69 L x 4,57 = 158,53 - desc. 17,34 = 141,19 (débito). Primeiro tanque cheio do Onix.
