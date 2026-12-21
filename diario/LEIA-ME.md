@@ -43,6 +43,7 @@ Dicas:
 | `FIM` | km final ; hora ; minutos de pausa (opcional) |
 | `HORAS` | tempo trabalhado (HH:MM), quando não houver hora de início e fim |
 | `PARCIAL` | (sem campos) marca o dia como ainda aberto |
+| `CARRO` | id do carro (ex.: `onix`): troca de carro a partir deste dia; o perfil vem de `perfil-<id>.txt`, que sobrescreve o `perfil.txt`. Cada carro tem seu hodômetro e seu consumo. |
 | `TANQUE_CHEIO` | km do hodômetro ; preço do litro ; combustível: tanque cheio sem compra no período (ponto de partida do consumo) |
 | `EXTRA` | descrição ; valor: dinheiro fora das corridas (não entra em médias nem na meta) |
 | `RECEITA` | app ; valor ; nº de corridas (opcional) |

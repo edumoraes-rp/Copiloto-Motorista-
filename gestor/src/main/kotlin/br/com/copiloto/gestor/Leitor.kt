@@ -13,10 +13,19 @@ import java.time.format.DateTimeFormatter
 object Leitor {
     private val formatoData = DateTimeFormatter.ofPattern("dd/MM/yyyy")
 
-    fun lerPerfil(texto: String): PerfilVeiculo {
+    /**
+     * Lê um perfil. Com mais de um texto (ex.: perfil.txt + perfil-onix.txt), os seguintes sobrescrevem
+     * as chaves do anterior; se um texto tiver linhas fixo.* (ou taxa_app), elas substituem as anteriores.
+     */
+    fun lerPerfil(vararg textos: String): PerfilVeiculo {
         val valores = mutableMapOf<String, String>()
-        val fixos = mutableListOf<CustoFixo>()
-        val taxas = mutableMapOf<String, Double>()
+        var fixos = mutableListOf<CustoFixo>()
+        var taxas = mutableMapOf<String, Double>()
+        for (texto in textos) {
+        val fixosTexto = mutableListOf<CustoFixo>()
+        val taxasTexto = mutableMapOf<String, Double>()
+        var temFixo = false
+        var temTaxa = false
         texto.lineSequence().forEachIndexed { i, bruta ->
             val linha = bruta.substringBefore('#').trim()
             if (linha.isEmpty()) return@forEachIndexed
@@ -27,11 +36,13 @@ object Leitor {
                 // taxa_app = app ; valor cobrado ; a cada quanto de receita
                 val partes = valor.split(';').map { it.trim() }
                 require(partes.size == 3) { "perfil.txt linha ${i + 1}: use taxa_app = app ; valor ; a cada quanto de receita" }
-                taxas[partes[0]] = Formato.lerNumero(partes[1]) / Formato.lerNumero(partes[2])
+                taxasTexto[partes[0]] = Formato.lerNumero(partes[1]) / Formato.lerNumero(partes[2])
+                temTaxa = true
             } else if (chave.startsWith("fixo.")) {
                 val descricao = valor.substringBefore(';').trim()
                 val quantia = Formato.lerNumero(valor.substringAfter(';', ""))
-                fixos += when (chave.removePrefix("fixo.")) {
+                temFixo = true
+                fixosTexto += when (chave.removePrefix("fixo.")) {
                     "mensal" -> CustoFixo(descricao, quantia)
                     "semanal" -> CustoFixo.semanal(descricao, quantia)
                     "anual" -> CustoFixo.anual(descricao, quantia)
@@ -40,6 +51,9 @@ object Leitor {
             } else {
                 valores[chave] = valor
             }
+        }
+        if (temFixo) fixos = fixosTexto
+        if (temTaxa) taxas = taxasTexto
         }
         fun obrigatorio(c: String) = valores[c] ?: throw IllegalArgumentException("perfil.txt: falta '$c'")
         return PerfilVeiculo(
@@ -65,11 +79,13 @@ object Leitor {
             var pausa = 0
             var minutos: Int? = null
             var parcial = false
+            var veiculo: String? = null
             val tanqueCheio = mutableListOf<TanqueCheio>()
             val receitas = mutableListOf<Receita>()
             val despesas = mutableListOf<Despesa>()
         }
         val dias = linkedMapOf<LocalDate, Rascunho>()
+        var veiculoAtual: String? = null
 
         texto.lineSequence().forEachIndexed { i, bruta ->
             val linha = bruta.trim()
@@ -80,7 +96,7 @@ object Leitor {
             if (c.getOrNull(1)?.uppercase() == "EXTRA") return@forEachIndexed // lido por lerExtras
             try {
                 val data = LocalDate.parse(c[0], formatoData)
-                val dia = dias.getOrPut(data) { Rascunho(data) }
+                val dia = dias.getOrPut(data) { Rascunho(data).also { it.veiculo = veiculoAtual } }
                 when (c.getOrNull(1)?.uppercase()) {
                     "INICIO" -> {
                         dia.kmInicial = campo(2)?.toInt() ?: erro("falta o km inicial")
@@ -92,6 +108,11 @@ object Leitor {
                         dia.pausa = campo(4)?.toInt() ?: 0
                     }
                     "PARCIAL" -> dia.parcial = true
+                    // Troca de carro: vale para este dia e os seguintes (perfil em perfil-<id>.txt).
+                    "CARRO" -> {
+                        veiculoAtual = campo(2)?.lowercase() ?: erro("falta o carro (ex.: onix)")
+                        dia.veiculo = veiculoAtual
+                    }
                     "TANQUE_CHEIO" -> dia.tanqueCheio += TanqueCheio(
                         km = campo(2)?.toInt() ?: erro("falta o km do hodômetro"),
                         precoLitro = campo(3)?.let(Formato::lerNumero),
@@ -116,7 +137,7 @@ object Leitor {
                         tanqueCheio = campo(5)?.uppercase() == "CHEIO",
                         combustivel = campo(6)?.uppercase(),
                     )
-                    else -> erro("tipo deve ser INICIO, FIM, HORAS, PARCIAL, TANQUE_CHEIO, RECEITA, DESPESA ou ABASTECIMENTO")
+                    else -> erro("tipo deve ser INICIO, FIM, HORAS, PARCIAL, CARRO, TANQUE_CHEIO, RECEITA, DESPESA ou ABASTECIMENTO")
                 }
             } catch (e: Exception) {
                 if (e.message?.startsWith("lancamentos.csv") == true) throw e
@@ -135,6 +156,7 @@ object Leitor {
                 minutosInformados = r.minutos,
                 parcial = r.parcial,
                 tanqueCheioNoKm = r.tanqueCheio,
+                veiculo = r.veiculo,
                 receitas = r.receitas,
                 despesas = r.despesas,
             )

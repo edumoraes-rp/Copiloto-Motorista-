@@ -1,0 +1,18 @@
+# Onix Plus 1.0 MT6 4P flex 2025/2026 (financiado), em uso a partir de 21/12/2026 (linha `21/12/2026;CARRO;onix`).
+# Sobrescreve o perfil.txt; meta e dias de trabalho do mês continuam vindo do perfil.txt.
+nome = Onix Plus 1.0 MT 2025/2026 flex
+posse = FINANCIADO
+
+# Estimativa até medir o consumo real (tela de custos: R$ 0,41/km). Etanol R$ 3,90 ÷ 9,5 km/L ≈ R$ 0,41/km.
+preco_combustivel = 3,90
+consumo_km_l = 9,5
+
+# Custos fixos combinados em 19-20/12 (IPVA pago pela loja até jan/2028; depreciação fora da conta).
+fixo.mensal = Financiamento ; 2724,00
+# Seguro Yelum (Autocompara), vigência 19/12/2026 a 19/12/2027: R$ 3.483,00 em 10x R$ 348,30.
+fixo.anual = Seguro ; 3483,00
+fixo.mensal = Limpeza ; 150,00
+fixo.mensal = Rastreador (parceria Atentiva) ; 103,00
+
+# Reserva de manutenção (óleo, pneus, freios, revisões): R$ 0,10 por km.
+manutencao_por_km = 0,10

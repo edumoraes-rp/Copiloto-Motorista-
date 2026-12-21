@@ -106,6 +106,8 @@ data class ResumoPeriodo(
     val piorDia: ResumoDia?,
     // combustível
     val consumoReal: ConsumoReal?,
+    /** Trechos medidos de todos os carros do período (carro → trecho), em ordem. */
+    val trechosDoPeriodo: List<Pair<String, TrechoConsumo>> = consumoReal?.trechos.orEmpty().map { "" to it },
     /** Custo de combustível por km usado nas contas (real, se medido; senão o do perfil). */
     val custoCombustivelPorKmUsado: Double,
     /** Combustível do último tanque cheio (o que está no tanque agora). */
@@ -143,7 +145,47 @@ data class ResumoPeriodo(
 // Motor de cálculo
 // ---------------------------------------------------------------------------
 
-class GestorDeFrota(private val perfil: PerfilVeiculo) {
+class GestorDeFrota(
+    private val perfil: PerfilVeiculo,
+    /** Outros carros usados no período (id → perfil), para dias com `veiculo` (troca de carro no mês). */
+    private val veiculos: Map<String, PerfilVeiculo> = emptyMap(),
+) {
+    private fun perfilDe(veiculo: String?): PerfilVeiculo =
+        veiculo?.let { veiculos[it] ?: throw IllegalArgumentException("Carro '$it' sem perfil (crie diario/perfil-$it.txt)") } ?: perfil
+
+    /** Perfil do carro em uso no último dia: é o que vale para metas e planejamento. */
+    fun perfilAtual(jornadas: List<Jornada>): PerfilVeiculo = perfilDe(jornadas.maxByOrNull { it.data }?.veiculo)
+
+    /** Dias seguidos com o mesmo carro: cada trecho tem seu hodômetro e seu consumo. */
+    private class Segmento(val gestor: GestorDeFrota, val perfil: PerfilVeiculo, val jornadas: List<Jornada>) {
+        val referencias = jornadas.flatMap { it.tanqueCheioNoKm }
+        val abastecimentos = jornadas.flatMap { it.abastecimentos }
+        val consumo = gestor.consumoReal(abastecimentos, referencias)
+        val ultimoCheio = gestor.ultimoTanqueCheio(abastecimentos, referencias)
+        val dias = jornadas.map { j ->
+            val fim = j.kmFinal
+            gestor.resumoDoDia(j, combustivelCalculado = if (fim != null) gestor.custoCombustivel(j.kmInicial, fim, consumo, ultimoCheio) else null)
+        }
+        val kmFora = jornadas.zipWithNext().sumOf { (a, b) ->
+            val fimAnterior = a.kmFinal ?: return@sumOf 0
+            (b.kmInicial - fimAnterior).coerceAtLeast(0)
+        }
+        val custoKmVariavel: Double = run {
+            val km = dias.sumOf { (it.kmRodado ?: 0).coerceAtLeast(0) }
+            (if (km > 0) dias.sumOf { it.custoCombustivel } / km else perfil.custoCombustivelPorKm) + perfil.manutencaoPorKm
+        }
+    }
+
+    private fun segmentos(ordenadas: List<Jornada>): List<Segmento> {
+        val grupos = mutableListOf<MutableList<Jornada>>()
+        for (j in ordenadas) {
+            if (grupos.isEmpty() || grupos.last().last().veiculo != j.veiculo) grupos += mutableListOf(j) else grupos.last() += j
+        }
+        return grupos.map { g ->
+            val p = perfilDe(g.first().veiculo)
+            Segmento(if (p === perfil) this else GestorDeFrota(p), p, g)
+        }
+    }
 
     fun resumoDoDia(
         jornada: Jornada,
@@ -276,14 +318,12 @@ class GestorDeFrota(private val perfil: PerfilVeiculo) {
     fun resumoDoPeriodo(jornadas: List<Jornada>, extras: List<ReceitaExtra> = emptyList()): ResumoPeriodo {
         require(jornadas.isNotEmpty()) { "Nenhuma jornada no período" }
         val ordenadas = jornadas.sortedBy { it.data }
-        val referencias = ordenadas.flatMap { it.tanqueCheioNoKm }
-        val abastecimentos = ordenadas.flatMap { it.abastecimentos }
-        val consumo = consumoReal(abastecimentos, referencias)
-        val ultimoCheio = ultimoTanqueCheio(abastecimentos, referencias)
-        val dias = ordenadas.map { j ->
-            val fim = j.kmFinal
-            resumoDoDia(j, combustivelCalculado = if (fim != null) custoCombustivel(j.kmInicial, fim, consumo, ultimoCheio) else null)
-        }
+        val segs = segmentos(ordenadas)
+        val atual = segs.last()
+        val perfil = atual.perfil
+        val consumo = atual.consumo
+        val ultimoCheio = atual.ultimoCheio
+        val dias = segs.flatMap { it.dias }
         val kmComFim = dias.sumOf { (it.kmRodado ?: 0).coerceAtLeast(0) }
         val custoCombKm = if (kmComFim > 0) dias.sumOf { it.custoCombustivel } / kmComFim else perfil.custoCombustivelPorKm
 
@@ -307,11 +347,9 @@ class GestorDeFrota(private val perfil: PerfilVeiculo) {
         val manutencaoPaga = porCategoria[Categoria.MANUTENCAO] ?: 0.0
         val combustivelPago = porCategoria[Categoria.COMBUSTIVEL] ?: 0.0
 
-        // Km entre o fim de um dia e o início do próximo.
-        val kmFora = ordenadas.zipWithNext().sumOf { (a, b) ->
-            val fimAnterior = a.kmFinal ?: return@sumOf 0
-            (b.kmInicial - fimAnterior).coerceAtLeast(0)
-        }
+        // Km entre o fim de um dia e o início do próximo (com o mesmo carro).
+        val kmFora = segs.sumOf { it.kmFora }
+        val custoKmFora = segs.sumOf { it.kmFora * it.custoKmVariavel }
         val custoKmVariavel = custoCombKm + perfil.manutencaoPorKm
 
         // Ponto de equilíbrio com o dia médio do período.
@@ -326,7 +364,7 @@ class GestorDeFrota(private val perfil: PerfilVeiculo) {
             dias.filter { it.alertas.isNotEmpty() }.forEach { d ->
                 d.alertas.forEach { add("${Formato.data(d.data)}: $it") }
             }
-            if (kmFora > 0) add("$kmFora km rodados fora do expediente (entre um dia e outro): custo de ${Formato.reais(kmFora * custoKmVariavel)} que não é do trabalho.")
+            if (kmFora > 0) add("$kmFora km rodados fora do expediente (entre um dia e outro): custo de ${Formato.reais(custoKmFora)} que não é do trabalho.")
             if (consumo == null) add("Consumo real ainda não medido: anote litros, km do hodômetro e 'CHEIO' em pelo menos dois abastecimentos de tanque cheio.")
             if (metaReceita > 0 && receita / n < metaReceita)
                 add("Receita média de ${Formato.reais(receita / n)}/dia está abaixo da meta de ${Formato.reais(metaReceita)}/dia (faltam ${Formato.reais(metaReceita - receita / n)}).")
@@ -369,14 +407,15 @@ class GestorDeFrota(private val perfil: PerfilVeiculo) {
             melhorDia = dias.maxByOrNull { it.lucroReal },
             piorDia = dias.minByOrNull { it.lucroReal },
             consumoReal = consumo,
+            trechosDoPeriodo = segs.flatMap { sg -> sg.consumo?.trechos.orEmpty().map { sg.perfil.nome to it } },
             custoCombustivelPorKmUsado = custoCombKm,
             combustivelAtual = ultimoCheio?.combustivel,
-            consumoAtualKmL = consumoAtual(consumo, ultimoCheio),
-            consumoAtualMedido = consumoAtual(consumo, ultimoCheio) != perfil.consumoKmPorLitro,
+            consumoAtualKmL = atual.gestor.consumoAtual(consumo, ultimoCheio),
+            consumoAtualMedido = atual.gestor.consumoAtual(consumo, ultimoCheio) != perfil.consumoKmPorLitro,
             saldoReservaManutencao = manutencao - manutencaoPaga,
             diferencaCombustivel = combustivel - combustivelPago,
             kmForaDoTrabalho = kmFora,
-            custoKmForaDoTrabalho = kmFora * custoKmVariavel,
+            custoKmForaDoTrabalho = custoKmFora,
             pontoEquilibrioDia = equilibrio,
             receitaNecessariaParaMetaDia = paraMeta,
             valorMinimoPorKm = if (kmMedio > 0) equilibrio / kmMedio else null,

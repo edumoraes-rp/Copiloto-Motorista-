@@ -194,4 +194,21 @@ class GestorDeFrotaTest {
         assertEquals(400.0 - 52.99, r.lucroCaixa, delta)
         assertEquals(50.0 + 10.0 + 100.0 + 300 * 52.99 / 600, r.custoTotal, delta)
     }
+
+    @Test
+    fun `troca de carro no mes usa o perfil e o hodometro de cada carro`() {
+        // Carro novo: R$ 4,00/L a 10 km/L = R$ 0,40/km; manutenção R$ 0,05/km; fixo R$ 1.300 ÷ 26 = R$ 50/dia
+        val novo = perfil.copy(nome = "Novo", precoCombustivel = 4.0, consumoKmPorLitro = 10.0,
+            custosFixos = listOf(CustoFixo("Parcela", 1300.0)), manutencaoPorKm = 0.05)
+        val g = GestorDeFrota(perfil, mapOf("novo" to novo))
+        val antigo = Jornada(LocalDate.of(2026, 12, 18), kmInicial = 1000, kmFinal = 1100)
+        val primeiro = Jornada(LocalDate.of(2026, 12, 21), kmInicial = 50000, kmFinal = 50100, veiculo = "novo")
+        val segundo = Jornada(LocalDate.of(2026, 12, 22), kmInicial = 50110, kmFinal = 50210, veiculo = "novo")
+        val r = g.resumoDoPeriodo(listOf(antigo, primeiro, segundo))
+        assertEquals(100 * 0.50 + 100 * 0.10 + 100.0, r.dias[0].custoTotal, delta)
+        assertEquals(100 * 0.40 + 100 * 0.05 + 50.0, r.dias[1].custoTotal, delta)
+        // Só os 10 km entre os dias do carro novo contam como fora do expediente (não o salto de hodômetro).
+        assertEquals(10, r.kmForaDoTrabalho)
+        assertEquals("Novo", g.perfilAtual(listOf(antigo, primeiro)).nome)
+    }
 }

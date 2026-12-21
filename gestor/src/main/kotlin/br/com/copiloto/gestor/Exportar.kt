@@ -53,9 +53,10 @@ object Exportar {
         d.receitaPorApp.map { (app, valor) -> linkedMapOf<String, Any?>("data" to d.data.toString(), "app" to app, "receita" to valor) }
     })
 
-    fun trechos(p: ResumoPeriodo): String = lista(p.consumoReal?.trechos.orEmpty().map { t ->
+    fun trechos(p: ResumoPeriodo): String = lista(p.trechosDoPeriodo.map { (carro, t) ->
         linkedMapOf<String, Any?>(
             "trecho" to "${t.kmInicio}-${t.kmFim}",
+            "carro" to carro,
             "km_inicio" to t.kmInicio, "km_fim" to t.kmFim,
             "combustivel" to (t.combustivel?.lowercase() ?: "—"),
             "km" to t.km, "litros" to t.litros, "km_por_litro" to t.kmPorLitro,

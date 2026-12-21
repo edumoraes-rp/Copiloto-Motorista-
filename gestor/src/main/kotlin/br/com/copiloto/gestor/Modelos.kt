@@ -146,6 +146,8 @@ data class Jornada(
      * Serve de ponto de partida para medir o consumo real, sem entrar como despesa.
      */
     val tanqueCheioNoKm: List<TanqueCheio> = emptyList(),
+    /** Carro usado no dia (id de diario/perfil-<id>.txt); null = o carro do perfil.txt. */
+    val veiculo: String? = null,
     val receitas: List<Receita> = emptyList(),
     val despesas: List<Despesa> = emptyList(),
 ) {

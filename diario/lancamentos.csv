@@ -139,3 +139,9 @@ data;tipo;campo1;campo2;campo3;campo4
 18/12/2026;RECEITA;Atentiva;151,80;1
 18/12/2026;HORAS;8:00
 18/12/2026;FIM;49084
+# 21/12 (seg): primeiro dia com o Onix Plus (HB20S da Movida devolvido; último km lançado do HB20S: 49.084).
+21/12/2026;INICIO;56388
+21/12/2026;CARRO;onix
+# Auto Posto Flórida (Av. Independência), 07:08: 34,69 L x 4,57 = 158,53 - desc. 17,34 = 141,19 (débito). Primeiro tanque cheio do Onix.
+21/12/2026;ABASTECIMENTO;141,19;34,69;56450;CHEIO;ETANOL
+21/12/2026;PARCIAL

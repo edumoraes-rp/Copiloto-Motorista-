@@ -14,14 +14,20 @@ import kotlin.system.exitProcess
 fun main(args: Array<String>) {
     val pasta = File(args.getOrElse(0) { "diario" })
     try {
-        val perfil = Leitor.lerPerfil(File(pasta, "perfil.txt").readText())
+        val base = File(pasta, "perfil.txt").readText()
+        val perfilBase = Leitor.lerPerfil(base)
+        // Outros carros do período: diario/perfil-<id>.txt (sobrescreve o perfil.txt), usados a partir de `data;CARRO;<id>`.
+        val veiculos = pasta.listFiles { f -> f.name.startsWith("perfil-") && f.name.endsWith(".txt") }.orEmpty()
+            .associate { it.name.removePrefix("perfil-").removeSuffix(".txt").lowercase() to Leitor.lerPerfil(base, it.readText()) }
         val jornadas = Leitor.lerLancamentos(File(pasta, "lancamentos.csv").readText())
         if (jornadas.isEmpty()) {
             println("Nenhum lançamento em ${pasta.path}/lancamentos.csv ainda.")
             return
         }
         val texto0 = File(pasta, "lancamentos.csv").readText()
-        val resumo = GestorDeFrota(perfil).resumoDoPeriodo(jornadas, Leitor.lerExtras(texto0))
+        val gestor = GestorDeFrota(perfilBase, veiculos)
+        val perfil = gestor.perfilAtual(jornadas)
+        val resumo = gestor.resumoDoPeriodo(jornadas, Leitor.lerExtras(texto0))
         val texto = Relatorio.gerar(perfil, resumo)
         Exportar.paraPasta(perfil, resumo, File(pasta, "painel"))
         println(texto)
@@ -115,16 +121,18 @@ object Relatorio {
         appendLine(if (perfil.manutencaoPorKm > 0) "## Combustível e manutenção" else "## Combustível")
         appendLine()
         val c = p.consumoReal
-        if (c != null) {
+        val varios = p.trechosDoPeriodo.map { it.first }.distinct().size > 1
+        if (c != null || p.trechosDoPeriodo.isNotEmpty()) {
             appendLine("Consumo medido entre tanques cheios (cada trecho paga o combustível que estava no tanque):")
             appendLine()
-            appendLine("| Trecho (km) | Combustível | Km | Litros | Km/L | R$/L | Custo | R$/km |")
-            appendLine("|---|---|---:|---:|---:|---:|---:|---:|")
-            c.trechos.forEach { t ->
-                appendLine("| ${f.num(t.kmInicio.toDouble())} → ${f.num(t.kmFim.toDouble())} | ${t.combustivel?.lowercase() ?: "—"} | ${t.km} | ${f.num(t.litros)} | ${f.num(t.kmPorLitro)} | ${f.reais(t.precoLitro)} | ${f.reais(t.custo)} | ${f.reais(t.custoPorKm)} |")
+            appendLine((if (varios) "| Carro " else "") + "| Trecho (km) | Combustível | Km | Litros | Km/L | R$/L | Custo | R$/km |")
+            appendLine((if (varios) "|---" else "") + "|---|---|---:|---:|---:|---:|---:|---:|")
+            p.trechosDoPeriodo.forEach { (carro, t) ->
+                appendLine((if (varios) "| $carro " else "") + "| ${f.num(t.kmInicio.toDouble())} → ${f.num(t.kmFim.toDouble())} | ${t.combustivel?.lowercase() ?: "—"} | ${t.km} | ${f.num(t.litros)} | ${f.num(t.kmPorLitro)} | ${f.reais(t.precoLitro)} | ${f.reais(t.custo)} | ${f.reais(t.custoPorKm)} |")
             }
             appendLine()
-            appendLine("- Km depois do último tanque cheio usam ${f.num(p.consumoAtualKmL)} km/L (${if (p.consumoAtualMedido) "último consumo medido com ${p.combustivelAtual?.lowercase()}" else "estimativa do perfil"}) até a próxima medição")
+            if (c == null) appendLine("- ${perfil.nome}: consumo ainda não medido; usando ${f.num(perfil.consumoKmPorLitro)} km/L a ${f.reais(perfil.precoCombustivel)}/L (${f.reais(perfil.custoCombustivelPorKm)}/km) até o segundo tanque cheio")
+            else appendLine("- Km depois do último tanque cheio usam ${f.num(p.consumoAtualKmL)} km/L (${if (p.consumoAtualMedido) "último consumo medido com ${p.combustivelAtual?.lowercase()}" else "estimativa do perfil"}) até a próxima medição")
         } else {
             appendLine("- Consumo real ainda não medido; usando o cadastrado: ${f.num(perfil.consumoKmPorLitro)} km/L a ${f.reais(perfil.precoCombustivel)}/L (${f.reais(perfil.custoCombustivelPorKm)}/km)")
         }

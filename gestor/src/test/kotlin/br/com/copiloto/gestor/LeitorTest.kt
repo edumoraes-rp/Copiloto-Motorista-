@@ -82,4 +82,44 @@ class LeitorTest {
         assertEquals(LocalDate.of(2026, 11, 8), e.data)
         assertEquals(350.0, e.valor, 1e-9)
     }
+
+    @Test
+    fun `perfil do carro novo sobrescreve o perfil base e troca os custos fixos`() {
+        val base = """
+            nome = HB20S
+            preco_combustivel = 3,52
+            consumo_km_l = 9,5
+            fixo.mensal = Aluguel ; 3300
+            dias_trabalhados_mes = 22
+            meta_receita_dia = 700
+        """.trimIndent()
+        val onix = """
+            nome = Onix Plus
+            posse = FINANCIADO
+            preco_combustivel = 3,90
+            fixo.mensal = Financiamento ; 2724
+            fixo.anual = Seguro ; 3483
+            manutencao_por_km = 0,10
+        """.trimIndent()
+        val p = Leitor.lerPerfil(base, onix)
+        assertEquals("Onix Plus", p.nome)
+        assertEquals(Posse.FINANCIADO, p.posse)
+        assertEquals(9.5, p.consumoKmPorLitro, 1e-9)
+        assertEquals(2724.0 + 290.25, p.custoFixoMensal, 1e-9)
+        assertEquals(700.0, p.metaReceitaDiaria, 1e-9)
+        assertEquals(22, p.diasTrabalhadosPorMes)
+    }
+
+    @Test
+    fun `linha CARRO vale para o dia e os seguintes`() {
+        val texto = """
+            18/12/2026;INICIO;48764
+            18/12/2026;FIM;49084
+            21/12/2026;INICIO;56388
+            21/12/2026;CARRO;Onix
+            22/12/2026;INICIO;56500
+        """.trimIndent()
+        val j = Leitor.lerLancamentos(texto)
+        assertEquals(listOf(null, "onix", "onix"), j.map { it.veiculo })
+    }
 }
