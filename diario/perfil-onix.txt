@@ -9,7 +9,9 @@ consumo_km_l = 9,5
 
 # Custos fixos combinados em 19-20/12 (IPVA pago pela loja até jan/2028; depreciação fora da conta).
 fixo.mensal = Financiamento ; 2724,00
-# Seguro Yelum (Autocompara), vigência 19/12/2026 a 19/12/2027: R$ 3.483,00 em 10x R$ 348,30.
+# Seguro Yelum (Autocompara), vigência 19/12/2026 a 19/12/2027: R$ 3.483,03 em 10x, débito em conta.
+# Vencimentos: 1ª 29/12/2026 R$ 348,25; 2ª a 9ª todo dia 29 (28/02/2027 em fevereiro) R$ 348,31; 10ª 29/09/2027 R$ 348,30.
+# No lucro real entra 3.483 ÷ 12 = R$ 290,25/mês; no dia do débito lançar DESPESA;SEGURO;valor (só caixa).
 fixo.anual = Seguro ; 3483,00
 fixo.mensal = Limpeza ; 150,00
 fixo.mensal = Rastreador (parceria Atentiva) ; 103,00
