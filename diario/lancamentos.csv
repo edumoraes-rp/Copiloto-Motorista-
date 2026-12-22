@@ -162,3 +162,6 @@ data;tipo;campo1;campo2;campo3;campo4
 22/12/2026;DESPESA;TAXA_APP;52,99;99 - plano Taxa 0%
 22/12/2026;HORAS;7:40
 22/12/2026;FIM;57241
+# Abastecimento de 22/12 20:48 (Posto Zona Sul, Jd. Botânico): 33,16 L x 4,57 = 151,54 - desc. 13,59 = 137,95 (PIX), tanque cheio no km 57.271.
+# A pedido, a despesa entra em 23/12: lançar no próximo dia de trabalho como
+# 23/12/2026;ABASTECIMENTO;137,95;33,16;57271;CHEIO;ETANOL
