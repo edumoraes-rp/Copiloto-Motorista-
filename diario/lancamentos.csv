@@ -155,3 +155,6 @@ data;tipo;campo1;campo2;campo3;campo4
 21/12/2026;RECEITA;99;202,25;9
 21/12/2026;HORAS;14:00
 21/12/2026;FIM;56943
+# 22/12 (ter): saída no km 56.959 (16 km de uso particular desde o fim de 21/12, 56.943). Dia aberto.
+22/12/2026;INICIO;56959
+22/12/2026;PARCIAL
