@@ -13,5 +13,6 @@
   {"trecho": "48412-48752", "carro": "HB20S 1.0 TGDI 2025/2026 flex (Movida)", "km_inicio": 48412, "km_fim": 48752, "combustivel": "etanol", "km": 340, "litros": 25.97, "km_por_litro": 13.09, "preco_litro": 4.19, "custo": 108.79, "custo_km": 0.32},
   {"trecho": "48752-49166", "carro": "HB20S 1.0 TGDI 2025/2026 flex (Movida)", "km_inicio": 48752, "km_fim": 49166, "combustivel": "etanol", "km": 414, "litros": 38.02, "km_por_litro": 10.89, "preco_litro": 4.06, "custo": 154.36, "custo_km": 0.37},
   {"trecho": "56450-56871", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 56450, "km_fim": 56871, "combustivel": "etanol", "km": 421, "litros": 37.71, "km_por_litro": 11.16, "preco_litro": 4.07, "custo": 153.48, "custo_km": 0.36},
-  {"trecho": "56871-57271", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 56871, "km_fim": 57271, "combustivel": "etanol", "km": 400, "litros": 33.16, "km_por_litro": 12.06, "preco_litro": 0.00, "custo": 0.00, "custo_km": 0.00}
+  {"trecho": "56871-57271", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 56871, "km_fim": 57271, "combustivel": "etanol", "km": 400, "litros": 33.16, "km_por_litro": 12.06, "preco_litro": 0.00, "custo": 0.00, "custo_km": 0.00},
+  {"trecho": "57271-57769", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 57271, "km_fim": 57769, "combustivel": "etanol", "km": 498, "litros": 34.59, "km_por_litro": 14.40, "preco_litro": 4.16, "custo": 143.90, "custo_km": 0.29}
 ]

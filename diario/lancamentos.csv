@@ -167,4 +167,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 23/12 (qua): saída no km 57.346 (105 km de uso particular desde o fim de 22/12, 57.241, incluindo a ida ao posto). Dia aberto.
 23/12/2026;INICIO;57346
 23/12/2026;ABASTECIMENTO;137,95;33,16;57271;CHEIO;ETANOL
+# Auto Posto Santana (Araras), 11:11, na volta de Jundiaí: 34,591 L x 3,97 = 137,32 - desc. 5,19 = 132,13 (débito). Tanque cheio.
+23/12/2026;ABASTECIMENTO;132,13;34,591;57769;CHEIO;ETANOL
 23/12/2026;PARCIAL

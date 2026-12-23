@@ -10,7 +10,7 @@ Período: **01/12/2026 a 23/12/2026**, 16 dia(s) trabalhado(s)
 | Custo real (combustível + operacionais + manutenção + fixos) | R$ 4.694,28 |
 | **Lucro real** | **R$ 4.989,10** |
 | Margem (lucro ÷ receita) | 51,52% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 7.096,06 |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 6.963,93 |
 
 | Indicador | Valor |
 |---|---:|
@@ -49,7 +49,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 2.297,14 |
+| Combustível | R$ 2.429,27 |
 | Pedágio | R$ 185,20 |
 | Taxa de app | R$ 104,98 |
 
@@ -74,9 +74,10 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | HB20S 1.0 TGDI 2025/2026 flex (Movida) | 48.752 → 49.166 | etanol | 414 | 38,02 | 10,89 | R$ 4,06 | R$ 154,36 | R$ 0,37 |
 | Onix Plus 1.0 MT 2025/2026 flex | 56.450 → 56.871 | etanol | 421 | 37,71 | 11,16 | R$ 4,07 | R$ 153,48 | R$ 0,36 |
 | Onix Plus 1.0 MT 2025/2026 flex | 56.871 → 57.271 | etanol | 400 | 33,16 | 12,06 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
+| Onix Plus 1.0 MT 2025/2026 flex | 57.271 → 57.769 | etanol | 498 | 34,59 | 14,4 | R$ 4,16 | R$ 143,90 | R$ 0,29 |
 
-- Km depois do último tanque cheio usam 12,06 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 1.924,86 × pago na bomba R$ 2.297,14: sobrou R$ 372,28 de combustível no tanque para os próximos dias.
+- Km depois do último tanque cheio usam 14,4 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 1.924,86 × pago na bomba R$ 2.429,27: sobrou R$ 504,41 de combustível no tanque para os próximos dias.
 - Reserva de manutenção: acumulou R$ 83,70, saldo R$ 83,70 (separe esse valor; ele paga óleo, pneus e freios).
 - Km fora do expediente: 913 km (custo R$ 332,36), não entram no lucro do trabalho.
 
@@ -108,7 +109,7 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | sex 18/12/2026 | 320 | 8h00 | 15 | R$ 487,38 | R$ 269,32 | R$ 218,06 | R$ 1,52 | R$ 27,26 | R$ 329,98 |
 | seg 21/12/2026 | 555 | 14h00 | 27 | R$ 804,88 | R$ 382,95 | R$ 421,93 | R$ 1,45 | R$ 30,14 | R$ 663,69 |
 | ter 22/12/2026 | 282 | 7h40 | 19 | R$ 417,65 | R$ 229,70 | R$ 187,95 | R$ 1,48 | R$ 24,52 | R$ 364,66 |
-| qua 23/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 148,51 | R$ -148,51 | — | — | R$ -137,95 |
+| qua 23/12/2026 *(parcial)* | — | — | 0 | R$ 0,00 | R$ 148,51 | R$ -148,51 | — | — | R$ -270,08 |
 
 ## Alertas
 
