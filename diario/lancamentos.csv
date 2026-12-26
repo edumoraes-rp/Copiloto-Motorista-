@@ -187,4 +187,6 @@ data;tipo;campo1;campo2;campo3;campo4
 26/12/2026;ABASTECIMENTO;131,69;31,43;58771;CHEIO;ETANOL
 # Lanche no Auto Posto Tubarão, 19:32 (calzone, energético, bisnaguinha), débito.
 26/12/2026;DESPESA;ALIMENTACAO;36,97;Lanche na volta de SP (Posto Tubarão)
+# Atentiva: Ribeirão -> São Bernardo (Tokio Marine) R$ 750,20 + São Bernardo -> Taboão R$ 112,20.
+26/12/2026;RECEITA;Atentiva;862,40;2
 26/12/2026;PARCIAL
