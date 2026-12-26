@@ -177,4 +177,8 @@ data;tipo;campo1;campo2;campo3;campo4
 # Abastecimento sem nota (informado pelo Du na noite de 24/12): R$ 100,00 a R$ 4,57/L = 21,88 L de etanol, PARCIAL, no km 58.232.
 # 24/12 (qui): folga, não trabalhou. Abastecimento emergencial (combustível acabando); os 158 km de 58.074 a 58.232 são uso particular.
 # A pedido, NÃO é despesa (presente da esposa): vale só para os litros/consumo. Lançar no próximo dia de trabalho com valor zero:
-# DD/12/2026;ABASTECIMENTO;0,00;21,88;58232;PARCIAL;ETANOL
+# (lançado em 26/12 abaixo)
+# 26/12 (sáb): dia extra de fim de semana, viagem Atentiva. Saída ao meio-dia no km 58.313.
+26/12/2026;INICIO;58313
+26/12/2026;ABASTECIMENTO;0,00;21,88;58232;PARCIAL;ETANOL
+26/12/2026;PARCIAL
