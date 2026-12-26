@@ -183,4 +183,6 @@ data;tipo;campo1;campo2;campo3;campo4
 26/12/2026;ABASTECIMENTO;0,00;21,88;58232;PARCIAL;ETANOL
 # Posto Quinhone e Yamaki (Lagoinha), 12:45: 26,34 L x 4,35 = 114,58 no cartão W.TUR (pago pelo pai) -> custo zero. Tanque cheio.
 26/12/2026;ABASTECIMENTO;0,00;26,34;58329;CHEIO;ETANOL
+# Auto Posto Tubarão (Taboão da Serra/SP), 19:25: 31,43 L x 4,19 = 131,69 (débito). Tanque cheio, para a volta.
+26/12/2026;ABASTECIMENTO;131,69;31,43;58771;CHEIO;ETANOL
 26/12/2026;PARCIAL
