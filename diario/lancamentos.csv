@@ -181,4 +181,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 26/12 (sáb): dia extra de fim de semana, viagem Atentiva. Saída ao meio-dia no km 58.313.
 26/12/2026;INICIO;58313
 26/12/2026;ABASTECIMENTO;0,00;21,88;58232;PARCIAL;ETANOL
+# Posto Quinhone e Yamaki (Lagoinha), 12:45: 26,34 L x 4,35 = 114,58 no cartão W.TUR (pago pelo pai) -> custo zero. Tanque cheio.
+26/12/2026;ABASTECIMENTO;0,00;26,34;58325;CHEIO;ETANOL
 26/12/2026;PARCIAL
