@@ -191,5 +191,7 @@ data;tipo;campo1;campo2;campo3;campo4
 26/12/2026;RECEITA;Atentiva;862,40;2
 # Saída ~12:10, chegada em casa ~23:20. Vai completar o tanque na manhã de 27/12 para fechar a média da volta.
 26/12/2026;HORAS;11:10
+# Tanque da volta, abastecido na manhã de 27/12 (Auto Posto Firenze, 08:12): 21,321 L x 4,49 - desc. 11,09 = 84,64 (99 Abastece PIX). Lançado em 26/12 a pedido.
+26/12/2026;ABASTECIMENTO;84,64;21,321;59141;CHEIO;ETANOL
 26/12/2026;FIM;59104
 # A pedido: o tanque cheio da manhã de 27/12 entra no dia 26/12 (custo da viagem a SP). Computador de bordo marcou 16,9 km/L na volta.
