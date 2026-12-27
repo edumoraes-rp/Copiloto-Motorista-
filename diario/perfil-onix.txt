@@ -29,3 +29,4 @@ manutencao_por_km = 0,10
 # (≈ R$ 15.900/mês de faturamento com R$ 1,30/km de receita e ~R$ 0,42/km de custo variável).
 # Aplicar na virada do mês (não agora, para não mudar a meta de dezembro de R$ 700):
 # meta_receita_dia = 720,00
+# dias_trabalhados_mes = 22 (o Du vai rodar pelo menos 22 dias; sábados completam)
