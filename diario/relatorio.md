@@ -7,10 +7,10 @@ Período: **01/12/2026 a 26/12/2026**, 17 dia(s) trabalhado(s)
 | | Valor |
 |---|---:|
 | Receita bruta | R$ 11.519,79 |
-| Custo real (combustível + operacionais + manutenção + fixos) | R$ 5.339,70 |
-| **Lucro real** | **R$ 6.180,09** |
-| Margem (lucro ÷ receita) | 53,65% |
-| Lucro de caixa (receita − tudo que foi pago) | R$ 8.547,04 |
+| Custo real (combustível + operacionais + manutenção + fixos) | R$ 5.358,51 |
+| **Lucro real** | **R$ 6.161,28** |
+| Margem (lucro ÷ receita) | 53,48% |
+| Lucro de caixa (receita − tudo que foi pago) | R$ 8.631,68 |
 
 | Indicador | Valor |
 |---|---:|
@@ -19,11 +19,11 @@ Período: **01/12/2026 a 26/12/2026**, 17 dia(s) trabalhado(s)
 | Corridas | 441 (ticket médio R$ 26,12) |
 | Ganho por km | R$ 1,63 |
 | Custo por km | R$ 0,76 |
-| Lucro por km | R$ 0,88 |
+| Lucro por km | R$ 0,87 |
 | Ganho por hora | R$ 58,18 |
-| Lucro por hora | R$ 31,21 |
+| Lucro por hora | R$ 31,12 |
 | Receita média por dia | R$ 677,63 |
-| Lucro real médio por dia | R$ 363,53 |
+| Lucro real médio por dia | R$ 362,43 |
 | Melhor dia | qui 17/12/2026: R$ 771,99 |
 | Pior dia | qui 10/12/2026: R$ 88,89 |
 
@@ -40,7 +40,7 @@ Período: **01/12/2026 a 26/12/2026**, 17 dia(s) trabalhado(s)
 
 | Custo | Valor | Por km |
 |---|---:|---:|
-| Combustível consumido (R$ 0,32/km) | R$ 2.233,08 | R$ 0,32 |
+| Combustível consumido (R$ 0,32/km) | R$ 2.251,89 | R$ 0,32 |
 | Despesas do dia a dia | R$ 327,15 | R$ 0,05 |
 | Reserva de manutenção (R$ 0,10/km) | R$ 235,60 | R$ 0,03 |
 | Custos fixos rateados (R$ 148,47/dia) | R$ 2.543,87 | R$ 0,36 |
@@ -49,7 +49,7 @@ Pagamentos lançados (o que saiu do bolso):
 
 | Categoria | Pago |
 |---|---:|
-| Combustível | R$ 2.645,60 |
+| Combustível | R$ 2.560,96 |
 | Pedágio | R$ 185,20 |
 | Taxa de app | R$ 104,98 |
 | Alimentação | R$ 36,97 |
@@ -78,21 +78,20 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | Onix Plus 1.0 MT 2025/2026 flex | 57.271 → 57.769 | etanol | 498 | 34,59 | 14,4 | R$ 4,16 | R$ 143,90 | R$ 0,29 |
 | Onix Plus 1.0 MT 2025/2026 flex | 57.769 → 58.329 | etanol | 560 | 48,22 | 11,61 | R$ 3,82 | R$ 184,19 | R$ 0,33 |
 | Onix Plus 1.0 MT 2025/2026 flex | 58.329 → 58.771 | etanol | 442 | 31,43 | 14,06 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
-| Onix Plus 1.0 MT 2025/2026 flex | 58.771 → 59.141 | etanol | 370 | 21,32 | 17,35 | R$ 4,19 | R$ 89,33 | R$ 0,24 |
 
-- Km depois do último tanque cheio usam 17,35 km/L (último consumo medido com etanol) até a próxima medição
-- Combustível consumido R$ 2.233,08 × pago na bomba R$ 2.645,60: sobrou R$ 412,52 de combustível no tanque para os próximos dias.
+- Km depois do último tanque cheio usam 14,06 km/L (último consumo medido com etanol) até a próxima medição
+- Combustível consumido R$ 2.251,89 × pago na bomba R$ 2.560,96: sobrou R$ 309,07 de combustível no tanque para os próximos dias.
 - Reserva de manutenção: acumulou R$ 235,60, saldo R$ 235,60 (separe esse valor; ele paga óleo, pneus e freios).
-- Km fora do expediente: 1152 km (custo R$ 404,83), não entram no lucro do trabalho.
+- Km fora do expediente: 1152 km (custo R$ 407,71), não entram no lucro do trabalho.
 
 ## Planejamento
 
 - Custos fixos: R$ 3.266,29/mês = R$ 148,47 por dia trabalhado (22 dias/mês)
-- **Ponto de equilíbrio:** faturar pelo menos **R$ 340,56 por dia** (rodando ~414,88 km) para não ter prejuízo
+- **Ponto de equilíbrio:** faturar pelo menos **R$ 341,66 por dia** (rodando ~414,88 km) para não ter prejuízo
 - **Valor mínimo por km:** R$ 0,82. Abaixo disso, na média, o dia dá prejuízo
 - **Meta de receita R$ 700,00/dia:** média atual R$ 677,63 (96,8% da meta); 7 de 17 dia(s) bateram a meta
-- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 385,90/dia, **R$ 8.489,81/mês**
-- Projeção do mês no ritmo atual: receita R$ 14.907,96, lucro real **R$ 7.997,77**
+- Batendo a meta todo dia, com o custo médio atual: lucro real de R$ 384,79/dia, **R$ 8.465,46/mês**
+- Projeção do mês no ritmo atual: receita R$ 14.907,96, lucro real **R$ 7.973,42**
 
 ## Dia a dia
 
@@ -114,13 +113,13 @@ Consumo medido entre tanques cheios (cada trecho paga o combustível que estava 
 | seg 21/12/2026 | 555 | 14h00 | 27 | R$ 804,88 | R$ 382,90 | R$ 421,98 | R$ 1,45 | R$ 30,14 | R$ 663,69 |
 | ter 22/12/2026 | 282 | 7h40 | 19 | R$ 417,65 | R$ 229,66 | R$ 187,99 | R$ 1,48 | R$ 24,52 | R$ 364,66 |
 | qua 23/12/2026 | 728 | 12h00 | 15 | R$ 974,01 | R$ 443,82 | R$ 530,19 | R$ 1,34 | R$ 44,18 | R$ 703,93 |
-| sáb 26/12/2026 | 791 | 11h10 | 2 | R$ 862,40 | R$ 350,20 | R$ 512,20 | R$ 1,09 | R$ 45,87 | R$ 609,10 |
+| sáb 26/12/2026 | 791 | 11h10 | 2 | R$ 862,40 | R$ 369,01 | R$ 493,39 | R$ 1,09 | R$ 44,18 | R$ 693,74 |
 
 ## Alertas
 
 - 17/12/2026: Km rodado muito alto (794 km): confira o hodômetro.
 - 23/12/2026: Km rodado muito alto (728 km): confira o hodômetro.
 - 26/12/2026: Km rodado muito alto (791 km): confira o hodômetro.
-- 1152 km rodados fora do expediente (entre um dia e outro): custo de R$ 404,83 que não é do trabalho.
+- 1152 km rodados fora do expediente (entre um dia e outro): custo de R$ 407,71 que não é do trabalho.
 - Receita média de R$ 677,63/dia está abaixo da meta de R$ 700,00/dia (faltam R$ 22,37).
 
