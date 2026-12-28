@@ -194,5 +194,8 @@ data;tipo;campo1;campo2;campo3;campo4
 26/12/2026;FIM;59104
 # A pedido: o tanque cheio da manhã de 27/12 entra no dia 26/12 (custo da viagem a SP). Computador de bordo marcou 16,9 km/L na volta.
 # Tanque da volta de SP, abastecido na manhã de 27/12 (Auto Posto Firenze, 08:12): 21,321 L x 4,49 - desc. 11,09 = 84,64 (99 Abastece PIX), cheio no km 59.141.
-# 27/12 (dom): folga. A pedido, a despesa entra em 28/12: lançar ao abrir o dia como
-# 28/12/2026;ABASTECIMENTO;84,64;21,321;59141;CHEIO;ETANOL
+# 27/12 (dom): folga. A pedido, a despesa entra em 28/12 (lançada abaixo).
+# 28/12 (seg): saída no km 59.198 (57 km particulares no domingo, desde o abastecimento no 59.141).
+28/12/2026;INICIO;59198
+28/12/2026;ABASTECIMENTO;84,64;21,321;59141;CHEIO;ETANOL
+28/12/2026;PARCIAL
