@@ -198,12 +198,12 @@ data;tipo;campo1;campo2;campo3;campo4
 # 28/12 (seg): saída no km 59.198 (57 km particulares no domingo, desde o abastecimento no 59.141).
 28/12/2026;INICIO;59198
 28/12/2026;ABASTECIMENTO;84,64;21,321;59141;CHEIO;ETANOL
-# Dia fraco: cidade parada no fim de ano, dinâmico baixo, sem Atentiva. Km final provisório (ainda voltando para casa, ~10 km a mais).
+# Dia fraco: cidade parada no fim de ano, dinâmico baixo, sem Atentiva. Km final confirmado em casa: 59.410.
 28/12/2026;RECEITA;99;111,20;9
 28/12/2026;RECEITA;Uber;137,54;9
 28/12/2026;RECEITA;Particular;25,00;1
 28/12/2026;HORAS;8:40
-28/12/2026;FIM;59398
+28/12/2026;FIM;59410
 # Seguro 1/10 (R$ 348,25): débito automático em 29/12, dinheiro já separado na conta em 28/12. Lançar no caixa ao abrir 29/12 (ou no próximo dia aberto):
 # 29/12/2026;DESPESA;SEGURO;348,25;Yelum parcela 1/10 (débito automático)
 # Reserva da semana 21-27/12 (R$ 840): R$ 348,25 ficaram para o seguro e R$ 491,75 foram para a conta da reserva.
