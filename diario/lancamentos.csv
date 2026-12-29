@@ -213,4 +213,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 29/12 (ter): saída às 6h53 no km 59.423.
 29/12/2026;INICIO;59423
 29/12/2026;DESPESA;SEGURO;348,25;Yelum parcela 1/10 (débito automático)
+# Auto Posto Quinhone e Yamaki (Lagoinha): 37,681 L x 4,35 = 163,91 no cartão W.TUR (pago pelo pai) -> custo zero. Tanque cheio, para a viagem a SP de 30/12.
+29/12/2026;ABASTECIMENTO;0,00;37,681;59551;CHEIO;ETANOL
 29/12/2026;PARCIAL

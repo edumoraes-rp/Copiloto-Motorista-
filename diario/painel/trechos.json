@@ -17,5 +17,6 @@
   {"trecho": "57271-57769", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 57271, "km_fim": 57769, "combustivel": "etanol", "km": 498, "litros": 34.59, "km_por_litro": 14.40, "preco_litro": 4.16, "custo": 143.90, "custo_km": 0.29},
   {"trecho": "57769-58329", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 57769, "km_fim": 58329, "combustivel": "etanol", "km": 560, "litros": 48.22, "km_por_litro": 11.61, "preco_litro": 3.82, "custo": 184.19, "custo_km": 0.33},
   {"trecho": "58329-58771", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 58329, "km_fim": 58771, "combustivel": "etanol", "km": 442, "litros": 31.43, "km_por_litro": 14.06, "preco_litro": 0.00, "custo": 0.00, "custo_km": 0.00},
-  {"trecho": "58771-59141", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 58771, "km_fim": 59141, "combustivel": "etanol", "km": 370, "litros": 21.32, "km_por_litro": 17.35, "preco_litro": 4.19, "custo": 89.33, "custo_km": 0.24}
+  {"trecho": "58771-59141", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 58771, "km_fim": 59141, "combustivel": "etanol", "km": 370, "litros": 21.32, "km_por_litro": 17.35, "preco_litro": 4.19, "custo": 89.33, "custo_km": 0.24},
+  {"trecho": "59141-59551", "carro": "Onix Plus 1.0 MT 2025/2026 flex", "km_inicio": 59141, "km_fim": 59551, "combustivel": "etanol", "km": 410, "litros": 37.68, "km_por_litro": 10.88, "preco_litro": 3.97, "custo": 149.59, "custo_km": 0.36}
 ]
