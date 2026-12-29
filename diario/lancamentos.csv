@@ -208,5 +208,9 @@ data;tipo;campo1;campo2;campo3;campo4
 28/12/2026;RECEITA;Atentiva;44,00;1
 28/12/2026;FIM;59423
 # Seguro 1/10 (R$ 348,25): débito automático em 29/12, dinheiro já separado na conta em 28/12. Lançar no caixa ao abrir 29/12 (ou no próximo dia aberto):
-# 29/12/2026;DESPESA;SEGURO;348,25;Yelum parcela 1/10 (débito automático)
+# (lançado em 29/12 abaixo)
 # Reserva da semana 21-27/12 (R$ 840): R$ 348,25 ficaram para o seguro e R$ 491,75 foram para a conta da reserva.
+# 29/12 (ter): saída às 6h53 no km 59.423.
+29/12/2026;INICIO;59423
+29/12/2026;DESPESA;SEGURO;348,25;Yelum parcela 1/10 (débito automático)
+29/12/2026;PARCIAL
