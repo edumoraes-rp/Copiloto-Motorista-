@@ -222,3 +222,6 @@ data;tipo;campo1;campo2;campo3;campo4
 29/12/2026;RECEITA;Particular;50,00;2
 29/12/2026;HORAS;5:00
 29/12/2026;FIM;59551
+# 30/12 (qua): saída no km 59.594 (43 km particulares desde o fim de 29/12, visita à mãe). Particular e depois viagem a Guarulhos.
+30/12/2026;INICIO;59594
+30/12/2026;PARCIAL
