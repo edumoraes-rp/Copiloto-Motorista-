@@ -225,4 +225,6 @@ data;tipo;campo1;campo2;campo3;campo4
 # 30/12 (qua): saída no km 59.594 (43 km particulares desde o fim de 29/12, visita à mãe). Particular e depois viagem a Guarulhos.
 30/12/2026;INICIO;59594
 30/12/2026;DESPESA;ALIMENTACAO;29,97;Refeição na viagem a Guarulhos
+# G.A.P. Posto de Serviços (Itaquaquecetuba/SP), 14:47: 35,62 L x 3,94 = 140,34 (dinheiro). Tanque cheio presumido (confirmar).
+30/12/2026;ABASTECIMENTO;140,34;35,62;60033;CHEIO;ETANOL
 30/12/2026;PARCIAL
