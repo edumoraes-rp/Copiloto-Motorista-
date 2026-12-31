@@ -240,4 +240,7 @@ data;tipo;campo1;campo2;campo3;campo4
 31/12/2026;INICIO;60696
 31/12/2026;ABASTECIMENTO;151,59;37,992;60653;CHEIO;ETANOL
 31/12/2026;RECEITA;Uber;43,45;1
-31/12/2026;PARCIAL
+# Atentiva Guaporé (Ribeirão) -> Frutal/MG e volta: R$ 445,50 (valor previsto; pedágios reembolsados). Horas estimadas: saída ~13h50, chegada ~18h50.
+31/12/2026;RECEITA;Atentiva;445,50;1
+31/12/2026;HORAS;5:00
+31/12/2026;FIM;61108
