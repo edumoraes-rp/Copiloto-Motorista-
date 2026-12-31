@@ -57,5 +57,7 @@
   {"data": "2026-12-29", "app": "Atentiva", "receita": 105.00},
   {"data": "2026-12-29", "app": "99", "receita": 18.97},
   {"data": "2026-12-29", "app": "Uber", "receita": 35.14},
-  {"data": "2026-12-29", "app": "Particular", "receita": 50.00}
+  {"data": "2026-12-29", "app": "Particular", "receita": 50.00},
+  {"data": "2026-12-30", "app": "Particular", "receita": 1225.00},
+  {"data": "2026-12-30", "app": "Atentiva", "receita": 339.90}
 ]
