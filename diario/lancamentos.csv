@@ -239,4 +239,5 @@ data;tipo;campo1;campo2;campo3;campo4
 # Abastecimento de 31/12 08:37 (Posto Vinhedo, Vila Tibério): 37,992 L x 4,37 - desc. 14,44 = 151,59 (débito), tanque cheio no km 60.653.
 31/12/2026;INICIO;60696
 31/12/2026;ABASTECIMENTO;151,59;37,992;60653;CHEIO;ETANOL
+31/12/2026;RECEITA;Uber;43,45;1
 31/12/2026;PARCIAL
