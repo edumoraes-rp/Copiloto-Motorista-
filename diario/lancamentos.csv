@@ -228,8 +228,11 @@ data;tipo;campo1;campo2;campo3;campo4
 # G.A.P. Posto de Serviços (Itaquaquecetuba/SP), 14:47: 35,62 L x 3,94 = 140,34 (dinheiro). Tanque cheio (confirmado).
 30/12/2026;ABASTECIMENTO;140,34;35,62;60033;CHEIO;ETANOL
 30/12/2026;DESPESA;ALIMENTACAO;37,95;Lanche em Santos, depois da Atentiva
-# Particular em Ribeirão (R$ 25), viagem particular a Guarulhos (R$ 1.200) e Atentiva Atibaia -> Santos (R$ 339,90). Volta Santos -> Ribeirão. Pedágios ainda não informados.
+# Particular em Ribeirão (R$ 25), viagem particular a Guarulhos (R$ 1.200) e Atentiva Atibaia -> Santos (R$ 339,90). Volta Santos -> Ribeirão.
 30/12/2026;RECEITA;Particular;1225,00;2
 30/12/2026;RECEITA;Atentiva;339,90;1
+# Pedágios C6 Tag de 30/12: 21 passagens, total R$ 231,42. Reembolsados pela Atentiva (trecho da corrida Atibaia -> Santos): Imigrantes 20,30 + 20,30, Fernão Dias 3,52, Via SP Serra 4,58, Rodoanel Sul 4,30 = R$ 53,00 (não entram como custo).
+# Pagos pelo Du (viagem particular a Guarulhos e volta de Santos): R$ 178,42.
+30/12/2026;DESPESA;PEDAGIO;178,42;Pedágios da viagem a Guarulhos e volta de Santos (sem os R$ 53,00 reembolsados pela Atentiva)
 30/12/2026;HORAS;16:00
 30/12/2026;FIM;60642
