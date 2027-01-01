@@ -15,6 +15,7 @@ fixo.mensal = Financiamento ; 2723,04
 # No lucro real entra 3.483 ÷ 12 = R$ 290,25/mês; no dia do débito lançar DESPESA;SEGURO;valor (só caixa).
 fixo.anual = Seguro ; 3483,00
 fixo.mensal = Limpeza ; 150,00
+# Rastreador: o Du informou ~R$ 100/mês em 01/01/2027; mantido R$ 103 até a 1ª fatura (ajustar valor e vencimento quando chegar).
 fixo.mensal = Rastreador (parceria Atentiva) ; 103,00
 
 # Reserva de manutenção (óleo, pneus, freios, revisões): R$ 0,10 por km.
@@ -24,6 +25,8 @@ manutencao_por_km = 0,10
 # Fabricante: a cada 10.000 km ou 12 meses (óleo Dexos 1 Gen3, 0W-20 no aspirado).
 # Motorista de aplicativo = uso severo -> adotado 5.000 km ou 6 meses:
 # próxima troca no km 61.106 ou em 19/05/2027, o que vier primeiro.
+# 01/01/2027 (km 61.156): o Du vai agendar a troca na concessionária nesta semana e confirmar lá o intervalo
+# (5.000, 7.000 ou 10.000 km da etiqueta da Localiza) e o que a garantia exige. Ajustar o intervalo depois.
 
 # META DE JANEIRO/2027 (combinada em 27/12): R$ 720,00/dia, seg a sex, para R$ 7.500 de lucro líquido/mês
 # (≈ R$ 15.900/mês de faturamento com R$ 1,30/km de receita e ~R$ 0,42/km de custo variável).
