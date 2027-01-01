@@ -1,5 +1,5 @@
 # Onix Plus 1.0 MT6 4P flex 2025/2026 (financiado), em uso a partir de 21/12/2026 (linha `21/12/2026;CARRO;onix`).
-# Sobrescreve o perfil.txt; meta e dias de trabalho do mês continuam vindo do perfil.txt.
+# Sobrescreve o perfil.txt; meta e dias de trabalho do mês vêm do perfil.txt (janeiro/2027: R$ 720,00/dia, 22 dias).
 nome = Onix Plus 1.0 MT 2025/2026 flex
 posse = FINANCIADO
 

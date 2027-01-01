@@ -19,6 +19,6 @@ manutencao_por_km = 0
 # 08/12 não foi trabalhado, então o plano é 22 dias (13 feitos até 18/12 + 9 de 21 a 31/12).
 dias_trabalhados_mes = 22
 # Meta de dezembro mantida em R$ 700/dia, a pedido (19/12). Internamente, objetivo de ~R$ 7.000 de lucro real.
-meta_receita_dia = 700,00
+meta_receita_dia = 720,00
 
 # 99, plano Taxa 0%: a taxa entra só no dia em que a 99 cobra (DESPESA;TAXA_APP), a pedido do Eduardo.
