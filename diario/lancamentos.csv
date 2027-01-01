@@ -6,7 +6,9 @@ data;tipo;campo1;campo2;campo3;campo4
 #
 # 01/01 (sex, feriado): abastecimento do pai (cartão W.TUR, nota a cobrar) no Auto Posto Quinhone e Yamaki, 08:53:
 # 38,581 L x 4,35 = 167,82 -> custo 0 para o Du. Tanque cheio no km 61.156. Trecho 60.653 -> 61.156: 503 km, 13,04 km/L.
-# PENDENTE: ao abrir o primeiro dia de janeiro, lançar nesse dia:
-#   dd/01/2027;CARRO;onix
-#   dd/01/2027;TANQUE_CHEIO;60653;3,99;ETANOL   (pode ir com data 01/01 se o motor aceitar)
-#   dd/01/2027;ABASTECIMENTO;0,00;38,581;61156;CHEIO;ETANOL
+01/01/2027;CARRO;onix
+01/01/2027;TANQUE_CHEIO;60653;3,99;ETANOL
+# 01/01 (sex, feriado): saída às 10h35 no km 61.172 (16 km particulares desde o abastecimento).
+01/01/2027;INICIO;61172
+01/01/2027;ABASTECIMENTO;0,00;38,581;61156;CHEIO;ETANOL
+01/01/2027;PARCIAL
